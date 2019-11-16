@@ -13,8 +13,8 @@
 
 ## 開発プラットホームによる環境の準備
 iOSを開発するための環境作りとAndroidを開発のための環境作りで準備するソフトが違うので担当の方をみてください。
-- [iOSの環境構築へ](./environment_setup_ios.md)
-- [Androidの環境構築へ](./environment_setup_android.md)
+- [iOSの環境構築へ](./environment_setup_ios)
+- [Androidの環境構築へ](./environment_setup_android)
 
 ---
 ## みんなで開発するための準備
@@ -31,7 +31,7 @@ iOSを開発するための環境作りとAndroidを開発のための環境作�
 PCのOSによって方法が少し異なっているので自分の環境に合わせて設定を行なっていきましょう。
 
 OSが...
-- [Macの場合](./environment_setup_git.md)
-- [Windowsの場合](./environment_setup_git.md)
+- [Macの場合](./environment_setup_git)
+- [Windowsの場合](./environment_setup_git)
 
 ---

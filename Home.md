@@ -6,7 +6,7 @@ Welcome to the AppGuideWiki wiki!
 あと、アプリ制作の現場では日々新たなライブラリや便利なツールが生まれていくので適宜導入していきましょう。
 
 # 目次
-1. [環境構築](./environment_setup/environment_setup.md)
+1. [環境構築](./environment_setup/environment_setup)
     
 
 # アプリの制作について
