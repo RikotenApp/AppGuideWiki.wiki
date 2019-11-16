@@ -4,4 +4,4 @@
 * [[Event Reports]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Event-Reports/_edit)
 * [[Tips]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Tips/_edit)
 * [[Problems]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Problems/_edit)
-* [[Impression of GitHub Wiki]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Impression-of-GitHub-Wiki/_edit)
+<!--* [[Impression of GitHub Wiki]] [:pencil:](https://github.com/muziyoshiz/docs/wiki/Impression-of-GitHub-Wiki/_edit)-->
