@@ -7,13 +7,26 @@
 やるべきことは
 
 - Xcodeのインストール
-- cocoapodのインストール
+- cocoapodsのインストール
 
 です。やっていきましょう。
 
 ---
 ## Xcodeのインストール
+XcodeはSwiftを使ってiOSのアプリの開発を行うためのソフトです。MacのApp Storeからインストールできるので、最新版のものをインストールしましょう。
 
+---
+## cocoapodsのインストール
+cocoapodはswiftで使うライブラリ管理をしてくれるものです。
 
---
-## cocoapodのインストール
+インストールの方法は
+
+```
+brew install cocoapods
+```
+
+と、ターミナルで打つだけ。
+
+Homebrew便利ですね。
+
+---
