@@ -30,11 +30,4 @@ Xcodeと同様に、Androidアプリ開発に必要不可欠な開発環境を�
 - Adobe Illustrator  
 ### Wiki
 - Github Wiki  
-今読んでるこれのことです。詳しくは[Wikiの説明](https://github.com/Rikoten/AppGuideWiki/wiki/wikiとは)を読んでください。  
-Wiki（ウィキ）とは、チームのメンバー全員が自由に編集できるWebサイトの総称で、ローカルなチーム内で必要な情報のいわば「まとめサイト」のようなものです。  
-チーム開発において情報の共有は大切です。  
-Slackはリアルタイムで情報を共有できるメリットがありますが、デメリットとして、①毎年ワークスペースが変わる②いちいち遡るのが面倒③無料プランでは10,000件以降のメッセージは消えてしまうことなどがあります。
-GoogleDriveは画像やスライドなど様々な形式のファイルを保存できますが、アクセスは微妙です。  
-そこで、消えると困る重要な情報や、何回も参照したい情報、長い間使うであろう基本的な情報はWikiのページとして共有することにします。  
-Wikiのサービスは色々ありますが、Githubに慣れていて見る回数も多いことや、Markdown方式で書けるなどの理由からとりあえずGithub Wikiを採用します。Wikiの使い方が浸透したり、Wikiにある情報が多くなってきたら他のサービスに乗り換えてもいいかもしれません。  
-[アプリ班のGithub Wiki](https://github.com/Rikoten/AppGuideWiki/wiki)
+今読んでるこれのことです。詳しくは[Wikiの説明](https://github.com/Rikoten/AppGuideWiki/wiki/Wikiとは)を読んでください。  
