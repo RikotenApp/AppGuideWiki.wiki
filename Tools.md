@@ -8,10 +8,12 @@ https://slack.com/downloads
 LINEと違い、Githubなどの外部ツールとの連携や、トピックごとにチャンネルを使い分けできることなどが魅力です。  
 アプリ班のメンバーは、PC版、スマホ版の両方をインストールし、Rikoten67th, 67th情報局の2つのワークスペースに入りましょう。    
 ### Gmail  
+https://support.google.com/accounts/answer/27441?hl=ja   
 メーリスを用いた**理工展連絡会員全体**向けの連絡用に使います。  
 情報局内やアプリ班内の連絡でGmailを使うことはありません。  
-Gmail以外にも、GoogleDriveやFirebaseなどGoogleアカウントは必須なので、持ってない人は[ここ](https://support.google.com/accounts/answer/27441?hl=ja)から作成しましょう(Wasedaメールのアカウントとは別の方が望ましいです)。    
+Gmail以外にも、GoogleDriveやFirebaseなどGoogleアカウントは必須なので、持ってない人は作成しましょう(Wasedaメールのアカウントとは別の方が望ましいです)。    
 ### LINE  
+https://line.me/ja/download  
 皆さんご存知のメッセージアプリ。理工展連絡会では、上記2つのツールのフォローアップ的な使い方をします。  
 具体的には、メーリスの通知確認や打ち上げの連絡、比較的重要度の低い連絡などに使います。
 ## アプリ開発用
