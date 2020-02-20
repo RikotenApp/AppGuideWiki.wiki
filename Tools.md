@@ -8,29 +8,38 @@ https://slack.com/downloads
 LINEと違い、Githubなどの外部ツールとの連携や、トピックごとにチャンネルを使い分けできることなどが魅力です。  
 アプリ班のメンバーは、PC版、スマホ版の両方をインストールし、Rikoten67th, 67th情報局の2つのワークスペースに入りましょう。    
 ### Gmail  
-メーリスを用いた**理工展連絡会員全体**向けの連絡用に使います。情報局内やアプリ班内の連絡でGmailを使うことはありません（メールでの連絡は堅苦しいので嫌です）。  
-Gmail以外にも、GoogleDriveやFirebaseなどGoogleアカウントは必須なので、持ってない人は[ここ](https://support.google.com/accounts/answer/27441?hl=ja)から作成しましょう(Wasedaメールのアカウントとは異なる方が望ましい)。    
+メーリスを用いた**理工展連絡会員全体**向けの連絡用に使います。  
+情報局内やアプリ班内の連絡でGmailを使うことはありません。  
+Gmail以外にも、GoogleDriveやFirebaseなどGoogleアカウントは必須なので、持ってない人は[ここ](https://support.google.com/accounts/answer/27441?hl=ja)から作成しましょう(Wasedaメールのアカウントとは別の方が望ましいです)。    
 ### LINE  
 皆さんご存知のメッセージアプリ。理工展連絡会では、上記2つのツールのフォローアップ的な使い方をします。  
-具体的には、メーリスの通知や重要性の低い連絡をする時に使います。
+具体的には、メーリスの通知確認や打ち上げの連絡、重要性の低い連絡の時などに使います。
 ## アプリ開発用
 ### Xcode  
 https://apps.apple.com/jp/app/xcode/id497799835?mt=12  
 AppleがiOSアプリ開発のために無償提供しているソフト。  
-iOSアプリの構築、実機検証、デバックという、アプリ開発を一元化した統合開発環境を提供しており、iOSアプリ開発には不可欠です。
+iOSアプリの構築、実機検証、デバックという、アプリ開発を一元化した統合開発環境を提供しており、iOSアプリ開発にメインで使うソフトです。
 ### Android Studio  
 https://developer.android.com/studio/?hl=ja  
 GoogleがAndroidアプリ開発のために無償提供しているソフト。  
-Xcodeと同様に、Androidアプリ開発に必要不可欠な開発環境を提供しています。
+Xcodeと同様に、Androidアプリ開発に必要不可欠な開発環境を提供しています。Android班はこのソフトをメインに使います。
 ### Github  
-バージョン管理
+https://github.co.jp/  
+バージョン管理用ツールです。
 ### Firebase
-データベース
+https://firebase.google.com/?hl=ja  
+Googleが提供するモバイルおよびWebアプリケーションのバックエンドサービス(mBaaS)です。  
+Firebaseを用いると、データベースや通知の管理などの面倒な作業をやる必要がなくなり、アプリの開発に専念できるメリットがあります。
 ### Adobe Illustrator  
-素材作成
+https://www.adobe.com/jp/products/illustrator/beginner.html  
+Adobe社が提供する画像編集用ソフトです(通称イラレ)。アプリ作成ではアイコンやボタンなどの素材作成に使います。  
+高機能ですが有料ソフトです。63号館のコンピュータールームのPCにもインストールされていてそこでは無料で使うことができます。  
+素材作成は、広報局のイラレが得意な人たちに発注することもできるのでイラレを持ってなくても大丈夫です。    
+それでもイラレに興味がある人はサークル内の「イラレ講習会」を受講しましょう。   
 
 ## その他
 ### Google Drive  
-ファイルや素材の保存
+Googleアカウントと連携させて使うことのできるオンラインストレージです。  
+文書や素材の保存を行います。  
 ### Github Wiki  
 今読んでるこれのことです。詳しくは[Wikiの説明](https://github.com/Rikoten/AppGuideWiki/wiki/Wikiとは)を読んでください。  
