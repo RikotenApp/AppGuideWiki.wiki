@@ -39,9 +39,17 @@ Adobe社が提供する画像編集用ソフトです(通称イラレ)。アプ�
 素材作成は、広報局のイラレが得意な人たちに発注することもできるのでイラレを持ってなくても大丈夫です。    
 それでもイラレに興味がある人はサークル内の「イラレ講習会」を受講しましょう。   
 
-## その他
+## タスク管理
+### Github Project
+Github上でタスク管理をできるサービスです。  
+タスクをドラッグ&ドロップで動かして`To do`、`In progress`、`Done`に分類して使います。  
+[リンク](https://github.com/Rikoten/AppGuideWiki/projects/1)
+
+## ストレージ
 ### Google Drive  
 Googleアカウントと連携させて使うことのできるオンラインストレージです。  
 文書や素材の保存を行います。  
+
+## Wiki
 ### Github Wiki  
 今読んでるこれのことです。詳しくは[Wikiの説明](https://github.com/Rikoten/AppGuideWiki/wiki/Wikiとは)を読んでください。  
