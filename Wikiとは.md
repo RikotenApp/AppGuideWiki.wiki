@@ -26,5 +26,6 @@ Wikiのサービスは色々ありますが、以下の理由からとりあえ�
 Wikiの使い方が浸透したり、Wikiの情報量が多くなってきたら他のサービスに乗り換えてもいいかもしれません。  
 
 ### リンク
+- [Markdownの書き方](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 - [アプリ班のGithub Wiki](https://github.com/Rikoten/AppGuideWiki/wiki)
 - [64期まで使用していた制作局編集チームのWiki](https://github.com/Rikoten/henshuwiki/wiki) (Wikiのお手本)
