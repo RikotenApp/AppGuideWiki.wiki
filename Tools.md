@@ -16,6 +16,11 @@ Gmail以外にも、GoogleDriveやFirebaseなどGoogleアカウントは必須�
 https://line.me/ja/download  
 皆さんご存知のメッセージアプリ。理工展連絡会では、上記2つのツールのフォローアップ的な使い方をします。  
 具体的には、メーリスの通知確認や打ち上げの連絡、比較的重要度の低い連絡などに使います。
+###  Zoom
+https://zoom.us/jp-jp/meetings.html  
+ビデオ会議用のアプリ。PCやスマホの画面を共有しながら会議ができます。  
+あまり使うことはないですが、2020年にコロナウイルスの流行でサークル活動で集合が禁止されていた時に活躍しました。
+
 ## アプリ開発用
 ### Xcode  
 https://apps.apple.com/jp/app/xcode/id497799835?mt=12  
