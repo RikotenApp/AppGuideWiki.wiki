@@ -5,7 +5,7 @@
 * [ウォークラリー](https://github.com/Rikoten/AppGuideWiki/wiki/collaboration_walkrally)　('18, '19)　財務局
 * 謎解きコラボ('18, '19)　企画局
 * 素材作成の制作依頼('18, '19)　制作局
-* 文章の校閲('18)　総務局
+* [文章の校閲](https://github.com/Rikoten/AppGuideWiki/wiki/collaboration_revision)('18)　総務局
 * 落とし物管理('18)　総務局
 * 理工展No.1電子投票('19)　広報局
 * Science cafeの割引クーポン('19)　企画局
