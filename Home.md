@@ -17,6 +17,7 @@
 
 # アプリの制作について
 ## iOS
+* [Swift学習用教材](./Swift_study)
 * [テスト](./iOS_test)
 
 ## Android
