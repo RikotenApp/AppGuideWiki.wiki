@@ -17,7 +17,7 @@
 
 # アプリの制作について
 ## iOS, Android共通
-* 開発手法
+* [開発手法](./development-methodology)
 * 企画・設計
 * 広報物調査
 * 制作依頼
