@@ -20,14 +20,17 @@
 * 開発手法
 * 企画・設計
 * 広報物調査
+* 制作依頼
 * 実装
 * テスト
 * 保守
 * Firebaseについて
-
+* 通知
+* Map
+* 利用規約・プライバシーポリシー
 
 ## iOS
 * [Swift学習用教材](./Swift_study)
-* [テスト](./iOS_test)
+* [TestFlightによるβテスト](./iOS_test)
 
 ## Android
