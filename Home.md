@@ -16,6 +16,16 @@
     
 
 # アプリの制作について
+## iOS, Android共通
+* 開発手法
+* 企画・設計
+* 広報物調査
+* 実装
+* テスト
+* 保守
+* Firebaseについて
+
+
 ## iOS
 * [Swift学習用教材](./Swift_study)
 * [テスト](./iOS_test)
