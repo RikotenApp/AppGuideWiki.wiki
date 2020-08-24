@@ -23,10 +23,10 @@ Homebrewをインストールするためにまずはターミナルを開きま
 
 次に、[Homebrewの公式ページ](https://brew.sh/index_ja)を開いて、そこにあるインストール用のスクリプトをコピーしてください。
 
-引き継ぎを書いている時点では以下のスクリプトになっていると思います。スクリプトは変更されている可能性があるので、公式サイトのものをコピーすることをお勧めします。
+引き継ぎを書いている時点では以下のスクリプトになっていると思います。スクリプトは変更されている可能性があるので、公式サイトのものをコピーすることをお勧めします。(2020/8/24：変更されていたため更新しました）
 
 ```ruby
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 
 コピーしたら、さっき起動したターミナルにそのスクリプトを貼り付けて、enterを押すだけ！
