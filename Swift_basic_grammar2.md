@@ -16,7 +16,7 @@ Swiftの基本文法です。自分のパソコンで実際にコードを書き
 if文を用いると、場合分け処理を行うことができる。 
 ~~~Swift
 var value = 5
-if value < 10{
+if (value < 10){
     print("value < 10")
 }
 ~~~
@@ -24,9 +24,9 @@ if value < 10{
 `value < 10`  
 ~~~Swift
 var value = 10
-if value < 10{
+if (value < 10){
     print("value < 10")
-}else if value == 10{
+}else if (value == 10){
     print("value = 10")
 }else{
     print("value > 10")
@@ -146,7 +146,7 @@ while文を用いても繰り返し処理を行うことができる。
 ~~~Swift
 var count = 1
 var ans = 0
-while count<=10{
+while (count<=10){
     ans += count
     count += 1
 }
