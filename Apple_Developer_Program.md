@@ -1,6 +1,6 @@
 ## Apple Developer Programとは？
 App Storeでアプリを公開するには、[Apple Developer Program](https://developer.apple.com/jp/programs/)への開発者登録が必要です(有料)。  
-開発者登録には年間11,900円(税抜)必要で、毎年理工展連絡会の予算から払っています。  
+開発者登録には年間11,800円(税抜)必要で、毎年理工展連絡会の予算から払っています。  
 
 ## 登録方法
 #### サイトにアクセス
