@@ -1,13 +1,17 @@
+## Apple Developer Programとは？
+App Storeでアプリを公開するには、[Apple Developer Program](https://developer.apple.com/jp/programs/)への開発者登録が必要です(有料)。  
+開発者登録には年間11,900円(税抜)必要で、毎年理工展連絡会の予算から払っています。  
 
-### サイトにアクセス
-https://developer.apple.com/jp/programs/ にアクセスし、右上の「登録」ボタンをクリックする。  
+## 登録方法
+#### サイトにアクセス
+[Apple Developer Program](https://developer.apple.com/jp/programs/)にアクセスし、右上の「登録」ボタンをクリックする。  
 次のページで「登録を開始する（英語）」ボタンをクリックする。  
 
-### Apple IDでログイン
+#### Apple IDでログイン
 Apple Developer Programに登録したいApple IDでログインする。Apple IDを作っていない場合は作る必要がある。  
 ログイン後、「Join the Apple Developer Program」をクリックし、「Enroll」->「Start Your Enrollment」と進む。  
 
-### 個人情報入力
+#### 個人情報入力
 「Confirm your personal information.」と出てくるので、氏名や電話番号、住所などの個人情報を入力する。  
 さらに、下の「Romanized Contact Information」には、**ローマ字で**個人情報を入力する。(例：新宿区->Shinjuku-ku)  
 入力したら「Continue」を押して次の画面へ進む。  
@@ -15,11 +19,11 @@ Apple Developer Programに登録したいApple IDでログインする。Apple I
 「Select your entity type.」と出るので、「Individual / Sole Proprietor」(個人事業主)を選択する。  
 規約が出るので、同意して次へ進む。  
 
-### 支払い
+#### 支払い
 支払いはクレジットカードかデビットカードでできる。  
 
 
-### 領収書の発行方法
+#### 領収書の発行方法
 Apple Developer Programの領収書を発行する方法 - Reasonable Code  
 https://reasonable-code.com/apple-developer-program-receipt/  
 
