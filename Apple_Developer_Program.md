@@ -5,15 +5,15 @@ https://developer.apple.com/jp/programs/ にアクセスし、右上の「登録
 
 ### Apple IDでログイン
 Apple Developer Programに登録したいApple IDでログインする。Apple IDを作っていない場合は作る必要がある。  
-ログイン後、「Join the Apple Developer Program」をクリックし、「Enroll」→「Start Your Enrollment」と進む。  
+ログイン後、「Join the Apple Developer Program」をクリックし、「Enroll」->「Start Your Enrollment」と進む。  
 
 ### 個人情報入力
-「Confirm your personal information.」と出てくるので、個人情報を入力する。  
+「Confirm your personal information.」と出てくるので、氏名や電話番号、住所などの個人情報を入力する。  
 さらに、下の「Romanized Contact Information」には、**ローマ字で**個人情報を入力する。(例：新宿区->Shinjuku-ku)  
 入力したら「Continue」を押して次の画面へ進む。  
 
 「Select your entity type.」と出るので、「Individual / Sole Proprietor」(個人事業主)を選択する。  
-規約が出るので、同意し次へ進む。  
+規約が出るので、同意して次へ進む。  
 
 ### 支払い
 支払いはクレジットカードかデビットカードでできる。  
@@ -25,7 +25,10 @@ https://reasonable-code.com/apple-developer-program-receipt/
 
 
 ### 個人登録と法人登録
-Apple Developer Programには個人登録と法人登録の2種類があるが、個人登録にしている。法人登録には、D-U-N-S®番号という法人番号が必要。  
+Apple Developer Programには個人登録と法人登録の2種類があるが、個人登録にしている。  
+個人登録ではなく、「理工展連絡会」名義で法人登録をすることも考えたがかなり厳しそう。  
+法人登録には、D-U-N-S®番号という法人番号が必要。  
+
 
 法人のステータス  
 開発者プログラムに登録するには、組織が法人であり、Appleと法的契約を結ぶことができる必要があります。 DBA、架空の企業、商号、支店は受け付けていません。法人名は、使用する予定の納税者番号に対応している必要があり、AppStoreおよびMacAppStoreで配布する可能性のあるアプリの製品ページに表示されます。例：売り手：ABC Company、Inc。  
