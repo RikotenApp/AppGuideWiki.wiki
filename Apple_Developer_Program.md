@@ -1,4 +1,3 @@
-あ
 
 ### サイトにアクセス
 https://developer.apple.com/jp/programs/ にアクセスし、右上の「登録」ボタンをクリックする。  
