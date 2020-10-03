@@ -9,6 +9,7 @@ App Storeでアプリを公開するには、[Apple Developer Program](https://d
 
 #### Apple IDでログイン
 Apple Developer Programに登録したいApple IDでログインする。Apple IDを作っていない場合は作る必要がある。  
+※Apple Developer Programへの登録は、Apple IDに登録した年齢(生年月日)が20歳以上である必要がある。未成年の人はできないので注意。(登録は通常3年生がやると思うので問題ないと思うが念のため。)   
 ログイン後、「Join the Apple Developer Program」をクリックし、「Enroll」->「Start Your Enrollment」と進む。  
 
 #### 個人情報入力
