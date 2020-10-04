@@ -22,12 +22,14 @@ Apple Developer Programに登録したいApple IDでログインする。Apple I
 
 #### 支払い
 支払いはクレジットカードかデビットカードでできる。  
-
+請求先
 
 #### 領収書の発行方法
 Apple Developer Programの領収書を発行する方法 - Reasonable Code  
 https://reasonable-code.com/apple-developer-program-receipt/  
 
+このページから領収書を発行する。  
+https://www.apple.com/jp/feedback/aos/receipt_request.html  
 
 ### 個人登録と法人登録
 Apple Developer Programには個人登録と法人登録の2種類があるが、個人登録にしている。  
@@ -46,3 +48,7 @@ Apple Developer Programには個人登録と法人登録の2種類があるが�
 
 D-U-N-S®番号  
 組織の身元と法人のステータスを確認できるように、組織にはD-U-N-S®番号が必要です。これらの一意の9桁の番号は、Dun＆Bradstreetによって割り当てられ、標準のビジネスIDとして広く使用されています。組織にすでにD-U-N-S®番号があるかどうかを確認し、必要に応じてリクエストできます。ほとんどの法域では無料です。  
+
+### その他
+Apple Developer お問い合わせ  
+https://developer.apple.com/contact/phone/jp/  
