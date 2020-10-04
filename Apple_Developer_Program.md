@@ -25,11 +25,9 @@ Apple Developer Programに登録したいApple IDでログインする。Apple I
 請求先
 
 #### 領収書の発行方法
-Apple Developer Programの領収書を発行する方法 - Reasonable Code  
-https://reasonable-code.com/apple-developer-program-receipt/  
-
 このページから領収書を発行する。  
 https://www.apple.com/jp/feedback/aos/receipt_request.html  
+注文番号を入力し、
 
 ### 個人登録と法人登録
 Apple Developer Programには個人登録と法人登録の2種類があるが、個人登録にしている。  
