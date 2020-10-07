@@ -24,7 +24,7 @@ Apple Developer Programに登録したいApple IDでログインする。Apple I
 支払いはクレジットカードかデビットカードでできる。  
 請求先
 
-"Your purchase may take up to 48 hours to process."とあるように、支払い後は実際に有料会員特典を使えるようになるまで48時間程度待たされることがあります。
+"Your purchase may take up to 48 hours to process."とあるように、支払い後は実際に有料会員特典を使えるようになるまで**48時間程度**待たされることがあります。
 
 #### 領収書の発行方法
 以下のページから領収書を発行する。  
