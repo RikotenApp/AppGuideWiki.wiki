@@ -22,7 +22,7 @@ Apple Developer Programに登録したいApple IDでログインする。Apple I
 <img src="https://github.com/Rikoten/AppGuideWiki/blob/master/apple_developer/apple_dev04.png" width="750">  
 
 #### 個人情報入力
-「Confirm your personal information.」と出てくるので、氏名や電話番号、住所などの個人情報を入力する。(ここでは必ず本名を入力する必要がある。個人登録の場合、理工展連絡会名義でApple IDを作ることはできない。)   
+「Confirm your personal information.」と出てくるので、氏名や電話番号、住所などの個人情報を入力する。(ここでは必ず本名を入力する必要がある。個人登録の場合、理工展連絡会名義でApple IDを作ることはできない。個人登録の場合、本名を入力しなければならない。cf.https://developer.apple.com/jp/support/identity-verification/)   
 さらに、下の「Romanized Contact Information」には、**ローマ字で**個人情報を入力する。(例：新宿区->Shinjuku-ku)  
 入力したら「Continue」を押して次の画面へ進む。  
 
@@ -30,10 +30,11 @@ Apple Developer Programに登録したいApple IDでログインする。Apple I
 規約が出るので、同意して次へ進む。  
 
 #### 支払い
-支払いはクレジットカードかデビットカードでできる。  
-請求先
+支払いはクレジットカードのみでできる。  
+Appleはクレジットカードの名義で本人確認をしているようなので、先ほど入力した個人情報の氏名とクレジットカードの名義を一致させなければならない。  
+請求先もクレジットカードの名義にしておく。  
 
-"Your purchase may take up to 48 hours to process."とあるように、支払い後は実際に有料会員特典を使えるようになるまで**48時間程度**待たされることがあります。
+`"Your purchase may take up to 48 hours to process."とあるように、支払い後は実際に有料会員特典を使えるようになるまで**48時間程度**待たされることがある。`
 
 #### 領収書の発行方法
 以下のページから領収書を発行する。  
@@ -43,15 +44,12 @@ https://www.apple.com/jp/feedback/aos/receipt_request.html
 
 領収書が発行されるまで、製品出荷後1週間程度待つ必要がある。**一度発行したご注文番号の領収証を再発行することはできないので注意！**
 
-### 個人登録と法人登録
-Apple Developer Programには個人登録と法人登録の2種類があるが、個人登録にしている。  
-個人登録ではなく、「理工展連絡会」名義で法人登録をすることも考えたがかなり厳しそう。  
-法人登録には、D-U-N-S®番号という法人番号が必要。  
-
-個人登録の場合、本名を入力しなければならない。  
-https://developer.apple.com/jp/support/identity-verification/  
-
 
 ### その他
 Apple Developer お問い合わせ  
 https://developer.apple.com/contact/phone/jp/  
+
+#### 個人登録と法人登録について
+Apple Developer Programには個人登録と法人登録の2種類があるが、個人登録にしている。  
+個人登録ではなく、「理工展連絡会」名義で法人登録をすることも考えたがかなり厳しそう。  
+法人登録には、D-U-N-S®番号という法人番号が必要。  
