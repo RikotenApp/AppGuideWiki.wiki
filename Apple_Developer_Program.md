@@ -6,14 +6,20 @@ App Storeでアプリを公開するには、[Apple Developer Program](https://d
 #### サイトにアクセス
 [Apple Developer Program](https://developer.apple.com/jp/programs/)にアクセスし、右上の「登録」ボタンをクリックする。  
 
-<img src="apple_developer/apple_dev01.png" width="250">  
+<img src="https://github.com/Rikoten/AppGuideWiki/blob/master/apple_developer/apple_dev01.png" width="750">  
   
 次のページで「登録を開始する（英語）」ボタンをクリックする。  
+<img src="https://github.com/Rikoten/AppGuideWiki/blob/master/apple_developer/apple_dev02.png" width="750">  
 
 #### Apple IDでログイン
 Apple Developer Programに登録したいApple IDでログインする。Apple IDを作っていない場合は作る必要がある。  
+
+<img src="https://github.com/Rikoten/AppGuideWiki/blob/master/apple_developer/apple_dev03.png" width="750">  
+
 ※Apple Developer Programへの登録は、Apple IDに登録した年齢(生年月日)が**20歳以上**である必要がある。未成年の人はできないので注意。(登録は通常3年生がやると思うので問題ないと思うが念のため。)   
 ログイン後、「Join the Apple Developer Program」をクリックし、「Enroll」->「Start Your Enrollment」と進む。  
+
+<img src="https://github.com/Rikoten/AppGuideWiki/blob/master/apple_developer/apple_dev04.png" width="750">  
 
 #### 個人情報入力
 「Confirm your personal information.」と出てくるので、氏名や電話番号、住所などの個人情報を入力する。(ここでは必ず本名を入力する必要がある。個人登録の場合、理工展連絡会名義でApple IDを作ることはできない。)   
