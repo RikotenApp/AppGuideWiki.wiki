@@ -5,6 +5,9 @@ App Storeでアプリを公開するには、[Apple Developer Program](https://d
 ## 登録方法
 #### サイトにアクセス
 [Apple Developer Program](https://developer.apple.com/jp/programs/)にアクセスし、右上の「登録」ボタンをクリックする。  
+
+<img src="apple_developer/apple_dev01.png" width="250">  
+  
 次のページで「登録を開始する（英語）」ボタンをクリックする。  
 
 #### Apple IDでログイン
