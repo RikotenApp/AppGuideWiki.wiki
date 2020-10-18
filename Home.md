@@ -33,6 +33,8 @@
 
 ## iOS
 * [Swift学習用教材](./Swift_study)
-* [TestFlightによるβテスト](./iOS_test)
 * [Apple Developer Programへの開発者登録](./Apple_Developer_Program)
+* [TestFlightによるβテスト](./iOS_test)
+* [アプリのリリース方法](./iOS_release)
 ## Android
+* [アプリのリリース方法](./Android_release)
