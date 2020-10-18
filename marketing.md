@@ -13,7 +13,7 @@
 まずは身近な理工展連絡会員や友達に広めてもらうようお願いしよう。
 
 ### SNS
-今年から新しいTwitterアカウント(https://twitter.com/rikotenapp_pub)を作って力入れてます。
+今年から新しいTwitterアカウント(https://twitter.com/rikotenapp_pub )を作って力入れてます。
 InstagramやFacebook, YouTubeなどもあります。
 
 ### 動画
