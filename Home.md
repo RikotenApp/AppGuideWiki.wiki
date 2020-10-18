@@ -29,7 +29,7 @@
 * [Firebaseについて](./Firebase)
 * 通知
 * Map
-* 利用規約・プライバシーポリシー
+* [利用規約・プライバシーポリシー](./tos_policy)
 
 ## iOS
 * [Swift学習用教材](./Swift_study)
