@@ -40,3 +40,6 @@
 * [アプリのリリース方法](./iOS_release)
 ## Android
 * [アプリのリリース方法](./Android_release)
+
+# アプリリリース後
+* [アプリの宣伝方法](./marketing)  
