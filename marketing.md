@@ -17,7 +17,7 @@
 なので、Webでいかに長い期間紹介されるかが鍵。  
 
 ### 2.2. SNS
-今年から新しいTwitterアカウント(https://twitter.com/rikotenapp_pub )を作って力入れてます。
+今年から新しいTwitterアカウント(https://twitter.com/rikotenapp_pub )を作って力入れてます。  
 InstagramやFacebook, YouTubeなどもあります。
 
 ### 2.3. 動画
