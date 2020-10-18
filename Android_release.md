@@ -3,6 +3,6 @@ Android アプリを公開するには、apk ファイルを作成して、[Goog
 https://akira-watson.com/android/apk.html  
 
 リリースに使うGoogleアカウントのメールアドレスとパスワード  
-https://drive.google.com/drive/u/2/folders/1-0zSIhJ2qzVKN7Ybbg6gmluI2o2l24VY  
+https://drive.google.com/file/d/1jlxaLpoZO0xt1-vHI0dPX6WGO3vTkj5u/view?usp=sharing   
 
 apkファイルを作成したら、上のアカウントを使ってGoogle Play Consoleにログインし、「リリースを作成」を押して、新しいリリースを作成できる。  
