@@ -6,18 +6,16 @@
 [理工展アプリ紹介スライド](https://github.com/Rikoten/AppGuideWiki/blob/master/%E7%90%86%E5%B7%A5%E5%B1%95%E3%82%A2%E3%83%97%E3%83%AA%E7%B4%B9%E4%BB%8B%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89.pdf)    
   
 [このWikiについて](./Wiki%E3%81%A8%E3%81%AF)  
- 
-[アプリ班の年間スケジュール](./Schedule)
-
-[毎週の活動ログ](./活動ログ)　←活動を欠席した人は見て
-  
 
 # 目次
 1. [環境構築](./environment_setup/environment_setup)
     
-# サークル運営について
+# アプリ班の運営について
+* [アプリ班の年間スケジュール](./Schedule)
+* [毎週の活動ログ](./活動ログ)　←活動を欠席した人は見て
 * [使用ツール](./Tools)
 * [会計関連(執筆中)](./%E4%BC%9A%E8%A8%88%E9%96%A2%E9%80%A3)
+
 
 # アプリの制作について
 ## iOS, Android共通
