@@ -21,6 +21,7 @@
 * [なぜアクセスを制限するのか？]
 * [構造体とプロトコル]
 * [プロパティラッパー]
+* [破壊的/非破壊的メソッド]
 
 ### SwiftUI
 * [SwiftUI 基礎](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI)
