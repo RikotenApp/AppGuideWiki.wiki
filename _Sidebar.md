@@ -2,7 +2,7 @@
 * [環境構築](./environment_setup/environment_setup)
 * [年間スケジュール](./Schedule)
 * [活動ログ](./活動ログ)
-* [学習用教材](./Swift_study)
+* [iOS 学習用教材](./Swift_study)
 <!--
 * [[Piled Books]]
 * [[Event Reports]]
