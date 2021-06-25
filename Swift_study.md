@@ -1,4 +1,4 @@
-## iOS学習用教材
+## iOS アプリ開発学習用教材
 ### はじめに
 * [Swiftとは？](https://github.com/Rikoten/AppGuideWiki/wiki/Swift%E3%81%A8%E3%81%AF%EF%BC%9F)
 * [Playgroundの準備](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_playground)
