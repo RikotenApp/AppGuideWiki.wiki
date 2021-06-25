@@ -23,6 +23,7 @@
 * [構造体]
 * [プロパティラッパー]
 * [破壊的/非破壊的メソッド]
+* [列挙型]
 
 ### SwiftUI
 * [SwiftUI 基礎](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI)
