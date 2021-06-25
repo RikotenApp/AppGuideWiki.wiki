@@ -7,6 +7,7 @@
 * [基本文法1](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar1)  
 * [基本文法2](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar2)
 * [クラス](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_class)
+* [構造体](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_class)
 * [基本文法＋](https://github.com/Rikoten/AppGuideWiki/wiki/Swift-基本文法＋) 
 
 ### 読みやすいコードを求めて
@@ -18,11 +19,8 @@
 * [なぜ型を使うのか？]
 * [なぜ Optional 型を使うのか？]
 * [なぜオブジェクト指向か？](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%81%AA%E3%81%9C%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91%E3%81%8B%EF%BC%9F)
-* [クラスを作る]
-* [クラスの継承]
 * [なぜアクセスを制限するのか？]
 * [プロトコル]
-* [構造体]
 * [プロパティラッパー]
 * [破壊的/非破壊的メソッド]
 * [列挙型]
