@@ -10,8 +10,8 @@
 * [構造体](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_class)
 * [基本文法＋](https://github.com/Rikoten/AppGuideWiki/wiki/Swift-基本文法＋) 
 
-### 美しいコードを求めて
-* [美しいコードとは何か？]
+### リーダブルコードを求めて
+* [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
 * [なぜ定数を使うのか？]
 * [命名について]
 * [ネストを減らす]
