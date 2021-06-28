@@ -12,7 +12,7 @@
 
 ### リーダブルコードを求めて
 * [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
-* [なぜ定数を使うのか？]
+* [なぜ定数を使うのか？](https://github.com/Rikoten/AppGuideWiki/wiki/const_value)
 * [命名について]
 * [ネストを減らす]
 * [アルゴリズムを使わない]
