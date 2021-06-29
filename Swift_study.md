@@ -15,7 +15,7 @@
 * [なぜ定数を使うのか？](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%81%AA%E3%81%9C%E5%AE%9A%E6%95%B0%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%8B)
 * [命名について](https://github.com/Rikoten/AppGuideWiki/wiki/naming)
 * [ネストを減らす]
-* [アルゴリズムを使わない]
+* [適切に処理を分割する]
 * [なぜ型を使うのか？]
 * [なぜ Optional 型を使うのか？]
 * [なぜオブジェクト指向か？](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%81%AA%E3%81%9C%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91%E3%81%8B%EF%BC%9F)
