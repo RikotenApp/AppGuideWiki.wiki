@@ -13,7 +13,7 @@
 ### リーダブルコードを求めて
 * [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
 * [なぜ定数を使うのか？](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%81%AA%E3%81%9C%E5%AE%9A%E6%95%B0%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%8B)
-* [命名について]
+* [命名について](https://github.com/Rikoten/AppGuideWiki/wiki/naming)
 * [ネストを減らす]
 * [アルゴリズムを使わない]
 * [なぜ型を使うのか？]
