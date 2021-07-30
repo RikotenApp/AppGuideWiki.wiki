@@ -1,10 +1,11 @@
-## Playground
-Playgroundとは、Xcodeが提供する簡単にSwiftを実行できる環境のことです。  
-まずは、Playgroundを使ってSwiftのコードを書いてみましょう。  
+# Swiftのコードを動かしたい！
+以下の空白のプレイグラウンドを選択することで、まっさらな状態でコーディングできます
 
-### Playgroundの始め方
-1. Xcodeを起動する。
-2. **Get started with a playground**を押す。
-3. **iOS**から**Blank**を選択した状態で**Next**を押す。
-4. ファイル名と保存するフォルダを選択し、**Create**を押す。
-5. プログラムを書いて、横向きの三角マークを押すと実行できる。
+<img src="https://i.gyazo.com/8dd37d0ac0d0920ccd9225db934e73b4.jpg" alt="img" width=500px />
+
+## Hello, world
+とりあえず動作確認のため Hello, World! を出力してみましょう。
+
+右下のレポートのようなアイコンを押すと、出力結果が表示されます。
+
+<img src="https://i.gyazo.com/9a3ab47862b6185347e9df359b187737.jpg" alt="img" width=1000px />
