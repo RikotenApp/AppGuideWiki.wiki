@@ -72,8 +72,8 @@ class Expert() {
     func turnLock(up: Bool, numberOfTimes: Int) {
         // 鍵を開ける処理 //
     }
-    
-	func moveForward(){
+
+    func moveForward(){
         // 歩く処理 //
     }
     
