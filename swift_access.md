@@ -48,7 +48,7 @@ calc.calc(1000) // 一人当たり 550 円です！
 
 喜び勇んで開けてみると、中からこんなリモコンが出てきました。
 
-<img src="https://i.gyazo.com/7b2d9f3a3ab577e8c751e142e5e6957d.jpg" alt="img" style="zoom:50%;" />
+<img src="https://i.gyazo.com/7b2d9f3a3ab577e8c751e142e5e6957d.jpg" alt="img" width=600px />
 
 
 
