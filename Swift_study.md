@@ -13,8 +13,9 @@
 * [クラス](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_class2)
 * [コンパイルエラーとランタイムエラー](https://github.com/RikotenApp/AppGuideWiki/wiki/swift_errors)
 * [アクセス修飾子](https://github.com/RikotenApp/AppGuideWiki/wiki/swift_access)
-* [構造体](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_struct)
+* [継承](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_inheritance)
 * [プロトコル](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_protocol)
+* [構造体](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_struct)
 
 ### リーダブルコードを求めて
 * [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
