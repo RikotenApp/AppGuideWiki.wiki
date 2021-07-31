@@ -16,6 +16,7 @@
 * [継承](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_inheritance)
 * [プロトコル](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_protocol)
 * [構造体](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_struct)
+* [そういや結局オブジェクト指向って？](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_object)
 
 ### リーダブルコードを求めて
 * [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
