@@ -158,7 +158,7 @@ print(person.name) // 田中
 
 ````swift
 class Person {
-    let name: string
+    var name: string
     
     init(name: string) {
         self.name = name // 引数nameの値をnameプロパティに代入！
