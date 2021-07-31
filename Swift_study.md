@@ -26,7 +26,7 @@
 * [なぜ型を使うのか？]
 * [なぜ Optional 型を使うのか？]
 * [プロパティラッパー]
-* [破壊的メソッドと非破壊的メソッド、そして immutable]
+* [破壊的メソッドと非破壊的メソッド、そして immutable](https://github.com/Rikoten/AppGuideWiki/wiki/swift_immutable)
 * [列挙型]
 
 ### SwiftUI
