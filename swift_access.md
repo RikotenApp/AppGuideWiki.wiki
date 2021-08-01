@@ -172,14 +172,15 @@ calc.tax = 0 				// 税率が変えられない（コンパイル時エラー）
 print(calc.tax)             // 読み取りもできない（コンパイル時エラー）
 ```
 
-でも、これだと読み取りはしたいんだけどなぁーって場合どうしたらいいでしょうか？
-
+でも、これだと読み取りはしたいんだけどなぁーって場合に困ります。  
 そんなときは `private(set)` を使いましょう！
+
+set...つまり書き込みをプライベートにってことですね。
 
 ````swift
 class Calc {
     private var member = 2
-    private(set) var tax = 0.1
+    private(set) var tax = 0.1  // 書き込みだけプライベートに！
     
     func calc(price: Int) {
         var priceWithTax = self.calcTax(price)	// もちろん内部では触れられる
@@ -196,7 +197,7 @@ class Calc {
     }
 }
 
-calc.tax = 0 				// 税率が変えられない（コンパイル時エラー）
+calc.tax = 0 		    // 税率が変えられない（コンパイル時エラー）
 print(calc.tax)             // 0.1 （読み取りはできる！）
 ````
 
