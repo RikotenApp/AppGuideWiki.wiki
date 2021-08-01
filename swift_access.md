@@ -161,3 +161,43 @@ calc.calcTax(1000) 			// メソッドも使えない（コンパイル時エラ�
 オブジェクトっぽいと思いません？内部のごちゃごちゃを隠ぺいして、使う必要があるものだけ使えるようにする...  
 個人的に大好きな機能の一つです。
 
+<br>
+
+## 読み取りはしたけど、書き変えはしたくない！
+
+さて、先ほどのコードだと読み取りも書き変えも出来ない状態でした。
+
+```swift
+calc.tax = 0 				// 税率が変えられない（コンパイル時エラー）
+print(calc.tax)             // 読み取りもできない（コンパイル時エラー）
+```
+
+でも、これだと読み取りはしたいんだけどなぁーって場合どうしたらいいでしょうか？
+
+そんなときは `private(set)` を使いましょう！
+
+````swift
+class Calc {
+    private var member = 2
+    private(set) var tax = 0.1
+    
+    func calc(price: Int) {
+        var priceWithTax = self.calcTax(price)	// もちろん内部では触れられる
+        var pricePerPerson = self.calcPerPerson(priceWithTax)	// もちろん内部では触れられる
+        print("一人当たり\(pricePerPerson)円です！") 
+    }
+    
+    private func calcTax(price: Int) {
+        return price * (tax + 1)
+    }
+    
+    private func calcPerPerson(price: Int) {
+        return price / self.tax  // もちろん内部では触れられる
+    }
+}
+
+calc.tax = 0 				// 税率が変えられない（コンパイル時エラー）
+print(calc.tax)             // 0.1 （読み取りはできる！）
+````
+
+サクッと実現できましたね！
