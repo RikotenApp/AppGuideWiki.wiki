@@ -1,1 +1,1 @@
-* C＃の使い方
+* [C＃の使い方](https://github.com/RikotenApp/AppGuideWiki/wiki/Unity_Csharpe_about)
