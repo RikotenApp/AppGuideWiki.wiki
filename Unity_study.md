@@ -5,9 +5,8 @@
 * [Unityでコードを動かそう！](https://github.com/RikotenApp/AppGuideWiki/wiki/Unity%E3%81%A7%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E5%8B%95%E3%81%8B%E3%81%9D%E3%81%86%EF%BC%81)
 
 ### C# 文法
-* [基本文法1](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar1)  
-* [基本文法2](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar2)
-* [基本文法＋](https://github.com/Rikoten/AppGuideWiki/wiki/Swift-基本文法＋) 
+* [基本文法1](https://github.com/Rikoten/AppGuideWiki/wiki/CS_basic_grammar1)  
+* [基本文法2](https://github.com/Rikoten/AppGuideWiki/wiki/CS_basic_grammar2)
 
 ### オブジェクト指向
 * [オブジェクト指向との向き合い方](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91%E3%81%A8%E3%81%AE%E5%90%91%E3%81%8D%E5%90%88%E3%81%84%E3%81%8B%E3%81%9F)
