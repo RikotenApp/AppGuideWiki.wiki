@@ -46,7 +46,8 @@ Nameを「Sample」とし「Create and Add」をクリックするとSample.cs�
 
 
 ## Hello World!を出力させよう。
-　ここから実際にスクリプトを変更してプログラミングを始めていきます。~~~csharp
+　ここから実際にスクリプトを変更してプログラミングを始めていきます。
+~~~csharp
  void Start()
     {
         Debug.Log("Hello World!");
