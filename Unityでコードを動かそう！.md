@@ -86,10 +86,19 @@ public class Sample : MonoBehaviour
 }
 ~~~
 
-完了したらCtrl+Sでこれを保存します。そして改めてUnityを開きましょう。Unityの中央上部にある「▶」の実行ボタンをクリックして実行すると、下部にHello World!の文字が現れます。また、Hello Worldの部分をダブルクリックするとConsoleウィンドウが出て以下の図のようになります。
+完了したらCtrl+Sでこれを保存します。そして改めてUnityを開きましょう。Unityの中央上部にある「▶」の実行ボタンをクリックして実行すると、下部にHello World!の文字が現れます。また、Hello World!の部分をダブルクリックするとConsoleウィンドウが出て以下の図のようになります。
 
 
 <img width="960" alt="01_09_HelloWorld" src="https://user-images.githubusercontent.com/51013828/128117261-a9ab3aa3-4fce-4637-b0e6-e01724161462.png">
+
+
+もう一度「▶」ボタンを押して実行を停止しましょう。
+
+プログラミングが成功しました！おめでとうございます！
+これからプログラムを学んでいきましょう！
+
+
+
 
 
 
