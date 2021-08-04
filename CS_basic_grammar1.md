@@ -13,8 +13,7 @@
 * [配列](#array)
 * [辞書](#dic)  
 
-参考コードは[こちら](https://github.com/aoyagih/SwiftWiki/blob/master/SwiftStudy1.swift)
-***
+
 
 ### <a name="print"> print文 </a>
 print文を用いると、実行結果を出力(画面に表示)することができる。  
