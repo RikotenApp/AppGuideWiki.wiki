@@ -132,7 +132,7 @@ Debug.Log("10+2");  //10+2と出力される
 
 練習問題1-4. 「2020を17で割ったあまり」と 3*7*7*11*13*37の計算結果をそれぞれ出力しよう。  
 練習問題1-5. 2つの文字列"矢口"と"くん"を+演算子で結合し、出力しよう。  
-練習問題1-5. 以下のコードの実行結果はどうなるか予測してみましょう。また実際に実行してみるとどうなるか確認しましょう。
+練習問題1-6. 以下のコードの実行結果はどうなるか予測してみましょう。また実際に実行してみるとどうなるか確認しましょう。
 ~~~csharp
 Debug.Log(4+3);
 Debug.Log("4"+"3"); 
@@ -187,14 +187,45 @@ name = "矢口くん";
 Debug.Log(name);//矢口くんが出力される
 ~~~
 
+練習問題1-6. int型で変数ageを宣言し、自分の年齢を代入し、出力させよう。また、string型で変数nameを宣言し、自分の名前を代入し、出力させよう。
 
 
+### <a name="var2"> 変数の続き </a>
+変数は宣言と同時に値を代入することができます。(変数の初期化)
+
+~~~csharp
+int number = 5;
+string neme = "矢口くん"
+~~~
+
+また以下のように変数同士でも計算や結合ができます。
+
+~~~csharp
+int number = 5;
+Debug.Log(number + 3);//8が出力される
+
+int number2 = 9;
+Debug.Log(number + number2);//14が出力される
+~~~
 
 
+~~~csharp
+string feeling = "大好き!";
+Debug.Log("C#" + feeling);//C#大好き!が出力される
+string name = "矢口くん";
+Debug.Log(name + feeling);//矢口くん大好き!が出力される
+~~~
 
+また、変数は中に入っている値を上書きすることができます。
+<img width="373" alt="02_02_上書き" src="https://user-images.githubusercontent.com/51013828/128150384-196452a5-1439-4c80-8fab-b14b058249b7.png">
 
+~~~csharp
+string feeling = "大好き!";
+Debug.Log(feeling);//大好き!が出力される
 
-
+feeling = "ふつう";//上書きする。一度宣言しているのでstring feelingとしないでfeelingのみを書く。
+Debug.Log(feeling);//ふつうが出力される
+~~~
 
 
 
