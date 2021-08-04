@@ -28,7 +28,7 @@
 <img width="960" alt="01_Cube作成" src="https://user-images.githubusercontent.com/51013828/128114307-2138e4ca-967a-4018-9981-f2798f765e99.png">
 
 
-Inspectorのタブを下にスクロールすると、以下のような「Add Component」のボタンがあるのでクリックしましょう。
+右側にあるInspectorのタブを下にスクロールすると、以下のような「Add Component」のボタンがあるのでクリックしましょう。
 
 
 <img width="960" alt="01_addComponent" src="https://user-images.githubusercontent.com/51013828/128114568-dc8d7973-f8b3-4415-b3a5-022d45eaae17.png">
@@ -45,7 +45,6 @@ Nameを「Sample」とし「Create and Add」をクリックするとSample.cs�
 <img width="960" alt="01_08_vsCode" src="https://user-images.githubusercontent.com/51013828/128115482-32a7c8e5-6cfd-41d6-83d8-7ccd6c78cf89.png">
 
 
-## Hello World!を出力させよう。
-　
+
 
 
