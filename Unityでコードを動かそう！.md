@@ -10,6 +10,7 @@
 テンプレートは3Dを選択し、適当なプロジェクト名をつけましょう。(ここではCSharpPracticeとしました。)また、保存先は各自の環境によって変わります。基本的には特にいじらないで問題ありません。そうしたら「作成」をクリックしてください。Unityを起動して以下の画面が出たら成功です。
 
 
+
 <img width="960" alt="01_Unity起動画面" src="https://user-images.githubusercontent.com/51013828/128113647-65f66755-e714-4967-b545-4903174d2e52.png">
 
 
@@ -23,3 +24,11 @@
 
 そうすると以下のような画面になります。
 
+
+<img width="960" alt="01_Cube作成" src="https://user-images.githubusercontent.com/51013828/128114307-2138e4ca-967a-4018-9981-f2798f765e99.png">
+
+
+Inspectorのタブを下にスクロールすると、以下のような「Add Component」のボタンがあるのでクリックしましょう。
+
+
+<img width="960" alt="01_addComponent" src="https://user-images.githubusercontent.com/51013828/128114568-dc8d7973-f8b3-4415-b3a5-022d45eaae17.png">
