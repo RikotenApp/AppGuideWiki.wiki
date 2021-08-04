@@ -14,7 +14,7 @@
 <img width="960" alt="01_Unity起動画面" src="https://user-images.githubusercontent.com/51013828/128113647-65f66755-e714-4967-b545-4903174d2e52.png">
 
 
-## Hello, World!を出力しよう
+## スクリプトを作ろう!
 　まずは以下の図のようにHierarchyのタブの中でカーソルを合わせ、右クリックを押します。そうすると以下のような項目が現れるので、3D Object->Cubeと選択をします。
 
 
@@ -32,3 +32,20 @@ Inspectorのタブを下にスクロールすると、以下のような「Add C
 
 
 <img width="960" alt="01_addComponent" src="https://user-images.githubusercontent.com/51013828/128114568-dc8d7973-f8b3-4415-b3a5-022d45eaae17.png">
+
+
+「Add Component」を下にスクロールすると、一番下に「New Script」の項目があるのでそれをクリックすると以下のような画面になります。
+
+
+<img width="175" alt="01_07_newScript" src="https://user-images.githubusercontent.com/51013828/128114976-7a85ac97-f975-4490-a9fb-00db3974a864.png">
+
+Nameを「Sample」とし「Create and Add」をクリックするとSample.csのスクリプトが新たに生成されます。生成されたSample.csのスクリプトをダブルクリックすると以下のような画面になります。(それぞれの使っているエディタによって表示形式が違うかもしれません。コードの文が同じようであれば問題ありません)
+
+
+<img width="960" alt="01_08_vsCode" src="https://user-images.githubusercontent.com/51013828/128115482-32a7c8e5-6cfd-41d6-83d8-7ccd6c78cf89.png">
+
+
+## Hello World!を出力させよう。
+　
+
+
