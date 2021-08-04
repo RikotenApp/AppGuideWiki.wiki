@@ -2,7 +2,7 @@
 ### はじめに
 * [Unityとは？](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_what)
 * [Unityインストール方法(未完)](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_install)
-* [さくっとコードを動かしてみよう](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_first)
+* [Unityでコードを動かそう！](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_first)
 
 ### Swift 文法
 * [基本文法1](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar1)  
