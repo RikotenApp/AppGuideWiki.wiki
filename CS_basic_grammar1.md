@@ -216,7 +216,8 @@ string name = "矢口くん";
 Debug.Log(name + feeling);//矢口くん大好き!が出力される
 ~~~
 
-また、変数は中に入っている値を上書きすることができます。
+また、変数は中に入っている値を上書きすることができます。  
+
 <img width="373" alt="02_02_上書き" src="https://user-images.githubusercontent.com/51013828/128150384-196452a5-1439-4c80-8fab-b14b058249b7.png">
 
 ~~~csharp
