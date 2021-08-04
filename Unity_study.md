@@ -1,7 +1,7 @@
 ## Unity アプリ開発学習用教材
 ### はじめに
 * [Unityとは？](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_what)
-* [Unityインストール方法](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_install)
+* [Unityインストール方法](https://github.com/RikotenApp/AppGuideWiki/wiki/Unity%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
 * [Unityでコードを動かそう！](https://github.com/Rikoten/AppGuideWiki/wiki/Unity_first)
 
 ### Swift 文法
