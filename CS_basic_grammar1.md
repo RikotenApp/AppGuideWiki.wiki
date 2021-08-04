@@ -210,22 +210,22 @@ Debug.Log(number + number2);//14が出力される
 
 
 ~~~csharp
-string feeling = "大好き!";
-Debug.Log("C#" + feeling);//C#大好き!が出力される
+string feeling = "好き";
+Debug.Log("C#" + feeling);//C#好きが出力される
 string name = "矢口くん";
-Debug.Log(name + feeling);//矢口くん大好き!が出力される
+Debug.Log(name + feeling);//矢口くん好きが出力される
 ~~~
 
 また、変数は中に入っている値を変更することができます。  
 
-<img width="373" alt="02_02_上書き" src="https://user-images.githubusercontent.com/51013828/128150384-196452a5-1439-4c80-8fab-b14b058249b7.png">
+<img width="344" alt="02_03上書きpng" src="https://user-images.githubusercontent.com/51013828/128152942-d7d0df3f-3c48-4997-9497-1778dd16894b.png">
 
 ~~~csharp
-string feeling = "大好き!";
-Debug.Log(feeling);//大好き!が出力される
+string feeling = "好き";
+Debug.Log(feeling);//好きが出力される
 
-feeling = "ふつう";//変更してもエラーはでない。一度宣言しているのでstring feelingとしないでfeelingのみを書く。
-Debug.Log(feeling);//ふつうが出力される
+feeling = "大好き!";//変更してもエラーはでない。一度宣言しているのでstring feelingとしないでfeelingのみを書く。
+Debug.Log(feeling);//大好き!が出力される
 ~~~
 
 
