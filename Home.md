@@ -18,7 +18,7 @@
 
 
 # アプリの開発について
-## iOS, Android共通
+## iOS, Android,Unity共通
 * [開発手法](./development-methodology)
 * 設計
 * 実装
@@ -38,6 +38,8 @@
 * [アプリのリリース方法](./iOS_release)
 ## Android
 * [アプリのリリース方法](./Android_release)
+## Unity
+* [Untiy学習用教材](./Unity_study)
 
 # アプリリリース後
 * [アプリの宣伝方法(執筆中)](./marketing)  
