@@ -18,21 +18,3 @@
 * [プロトコル](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_protocol)
 * [構造体](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_struct)
 * [そういや結局オブジェクト指向って？](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_object)
-
-### リーダブルコードを求めて
-* [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
-* [なぜ定数を使うのか？](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%81%AA%E3%81%9C%E5%AE%9A%E6%95%B0%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%8B)
-* [命名について](https://github.com/Rikoten/AppGuideWiki/wiki/naming)
-* [ネストを減らす]
-* [適切に処理を分割する]
-* [なぜ型を使うのか？]
-* [なぜ Optional 型を使うのか？]
-* [プロパティラッパー]
-* [破壊的メソッドと非破壊的メソッド、そして immutable](https://github.com/Rikoten/AppGuideWiki/wiki/swift_immutable)
-* [列挙型]
-
-### SwiftUI
-* [SwiftUI 基礎](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI)
-* [データバインディング]
-* [ToDo アプリを作る]
-* [メッセージアプリを作る]
