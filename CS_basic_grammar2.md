@@ -2,12 +2,14 @@
 Swiftの基本文法です。自分のパソコンで実際にコードを書きながら覚えていきましょう。
 
 ## 目次
+* [演算子](#)
 * [if文](#if)
 * [switch文](#switch)
 * [for-in文](#for)
 * [while文](#while)
+* [配列](#array)
 * [関数](#func)
-* [nil,Optional型](#nil)
+
 
 参考コードは[こちら](https://github.com/aoyagih/SwiftWiki/blob/master/SwiftStudy2.swift)
 ***
@@ -185,20 +187,3 @@ func showTestScore(mathematicsTestScore score: Int) -> String{
 showTestScore(mathematicsTestScore: 80)
 ~~~
 
-### <a name="nil"> nil,Optional型 </a>
-変数の初期値には`nil`(nullみたいなもの)を代入することが多い。  
-`nil`を代入可能にするにはOptional型を利用する必要がある。  
-Optional型とは値が存在しない状態を持つかもしれない型で、型の最後に`?`をつけて定義する(これをOptional型でラップするという)。   
-Optional型変数を利用する際は、`if let 変数名 = 変数名`構文で、変数が`nil`でないことを確認する必要がある(これをアンラップするという)。
-~~~Swift
-var animal: String?  //OptionalのString型変数を宣言
-animal = "dog"
-print(animal)  //このままではOptional("dog")と出力されてしまう。
-if let animal = animal{    //アンラップ処理
-    print(animal)     //dogと出力
-}
-//アンラップ後の変数を使用しない場合
-if let _ = animal {
-    print("animal is not nil")    //animal is not nilと出力
-}
-~~~
