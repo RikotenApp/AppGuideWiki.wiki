@@ -4,7 +4,7 @@
 * [Unityインストール方法](https://github.com/RikotenApp/AppGuideWiki/wiki/Unity%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
 * [Unityでコードを動かそう！](https://github.com/RikotenApp/AppGuideWiki/wiki/Unity%E3%81%A7%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E5%8B%95%E3%81%8B%E3%81%9D%E3%81%86%EF%BC%81)
 
-### Swift 文法
+### C# 文法
 * [基本文法1](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar1)  
 * [基本文法2](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_basic_grammar2)
 * [基本文法＋](https://github.com/Rikoten/AppGuideWiki/wiki/Swift-基本文法＋) 
