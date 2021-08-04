@@ -39,20 +39,32 @@
 
 <img width="175" alt="01_07_newScript" src="https://user-images.githubusercontent.com/51013828/128114976-7a85ac97-f975-4490-a9fb-00db3974a864.png">
 
-Nameを「Sample」とし「Create and Add」をクリックするとSample.csのスクリプトが新たに生成されます。生成されたSample.csのスクリプトをダブルクリックすると以下のような画面になります。(それぞれの使っているエディタによって表示形式が違うかもしれません。コードの文が同じようであれば問題ありません)
+Nameを「Sample」とし「Create and Add」をクリックするとSample.csのスクリプトが新たに生成されます。この状態で一度保存をしておきましょう。Ctrl+Sで保存することができます。(キーボードにあるCtrlキーを押しながらSキーを押すと保存されます)生成されたSample.csのスクリプトをダブルクリックすると以下のような画面になります。(それぞれの使っているエディタによって表示形式が違うかもしれません。コードの文が同じようであれば問題ありません)
 
 
 <img width="960" alt="01_08_vsCode" src="https://user-images.githubusercontent.com/51013828/128115482-32a7c8e5-6cfd-41d6-83d8-7ccd6c78cf89.png">
 
 
 ## Hello World!を出力させよう。
-　ここから実際にスクリプトを変更してプログラミングを始めていきます。
+　ここから実際にスクリプトを変更してプログラミングを始めていきます。Start()の内部を以下のように変更します。
+
+変更前
+~~~csharp
+ void Start()
+    {
+       
+    }
+~~~
+
+変更後
 ~~~csharp
  void Start()
     {
         Debug.Log("Hello World!");
     }
 ~~~
+
+Sample.csの全体は以下のようになります。
 ~~~csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -73,6 +85,11 @@ public class Sample : MonoBehaviour
     }
 }
 ~~~
+
+完了したらCtrl+Sでこれを保存します。そして改めてUnityを開きましょう。Unityの中央上部にある「▶」の実行ボタンをクリックして実行すると、下部にHello World!の文字が現れます。また、Hello Worldの部分をダブルクリックするとConsoleウィンドウが出て以下の図のようになります。
+
+
+<img width="960" alt="01_09_HelloWorld" src="https://user-images.githubusercontent.com/51013828/128117261-a9ab3aa3-4fce-4637-b0e6-e01724161462.png">
 
 
 
