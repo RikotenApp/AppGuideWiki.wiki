@@ -10,7 +10,7 @@
 * [数値と文字列の違い](#ope3)
 * [変数](#var)
 * [変数の型](#type)
-* [配列](#array)
+
  
 
 
@@ -308,28 +308,5 @@ Debug.Log((float)x/y);//2.5が出力
 
 (ここではvar型については割愛します)
 
-
-### <a name="array"> 配列 </a>
-配列を利用することで複数の値を持つ変数を定義できる。  
-配列の定義は、`var(またはlet) 配列名: [要素の型] = [要素0、要素1、要素2…]`で定義する方法と、`var 配列名: [要素の型] = [要素の型]()`で宣言し後から要素を追加する方法の２つがある。  
-配列にも、要素の変更や追加・削除ができる可変(ミュータブル)な配列と不変(イミュータブル)な配列がある。  
-要素を変更する必要がない時は、不具合の防止やプログラムの見やすさの観点からできるだけイミュータブルな配列を使うことが望ましい。
-| fruits[0] | fruits[1] | fruits[2] |
-|:----:|:----:|:----:|
-| Apple | Banana | Orange |
-- 可変(ミュータブル)な配列
-~~~Swift
-var fruits: [String] = [String]()
-fruits.append("Apple")    //「配列名.append(要素)」で新しく要素を追加
-fruits.append("Banana")
-fruits.append("Orange")
-print(fruits[0])  //Apple
-~~~
-- 不変(イミュータブル)な配列
-~~~Swift
-let cities: [String] = ["Tokyo", "Osaka", "Nagoya"]
-print(cities[1])  //Osaka
-//cities.append("Yokohama")はエラーになる。
-~~~
 
 
