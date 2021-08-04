@@ -45,6 +45,12 @@ Nameを「Sample」とし「Create and Add」をクリックするとSample.cs�
 <img width="960" alt="01_08_vsCode" src="https://user-images.githubusercontent.com/51013828/128115482-32a7c8e5-6cfd-41d6-83d8-7ccd6c78cf89.png">
 
 
+## Hello World!を出力させよう。
+　ここから実際にスクリプトを変更してプログラミングを始めていきます。
+~~~CS
+// プログラム1-1  
+print("Hello, world!")
+~~~
 
 
 
