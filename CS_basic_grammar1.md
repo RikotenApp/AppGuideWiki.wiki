@@ -15,14 +15,37 @@
 
 
 
-### <a name="print"> print文 </a>
-print文を用いると、実行結果を出力(画面に表示)することができる。  
-まずは、以下のコードでHello, world!という文字列を出力してみよう。  
+### <a name="print"> Debug.Log() </a>
+Debug.Log()を用いると、実行結果をConsoleウィンドウに出力(画面に表示)することができます。  
+まずは、以下のコードでHello World!という文字列を出力してみよう。(復習)  
 ~~~csharp
-// プログラム1-1  
-print("Hello world!")
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Sample : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        // プログラム1-1
+        Debug.Log("Hello World!");
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
 ~~~
-練習問題1-1. 上のプログラム1-1を書き換えて、"Hello, Rikoten!"と出力してみよう。  
+
+
+
+
+練習問題1-1. 上のプログラム1-1を書き換えて、"Hello Rikoten!"と出力してみよう。
+
+なお、この後はStart()の文のみを書いていきます。  
 
 
 ### <a name="comment"> コメントの挿入　</a>
