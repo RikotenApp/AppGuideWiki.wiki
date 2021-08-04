@@ -47,7 +47,7 @@ Nameを「Sample」とし「Create and Add」をクリックするとSample.cs�
 
 ## Hello World!を出力させよう。
 　ここから実際にスクリプトを変更してプログラミングを始めていきます。
-~~~CS
+~~~cs
 // プログラム1-1  
 print("Hello, world!")
 ~~~
