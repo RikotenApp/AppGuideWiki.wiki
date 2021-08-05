@@ -209,6 +209,26 @@ if(rank == 1){
 ~~~
 出力結果  
 `銀メダル`   
+
+~~~csharp
+int rank = 2;
+switch(rank){
+    case 1:
+        Debug.Log("金メダル"); 
+        break;
+    case 2:
+        Debug.Log("銀メダル"); 
+        break;
+    case 3:
+        Debug.Log("銅メダル"); 
+        break;
+    default:
+        Debug.Log("参加賞"); 
+        break;
+}
+~~~
+
+
 - 文字列もOK   
 ~~~Swift
 var str = "Apple"
