@@ -431,6 +431,34 @@ Start(){
 
 ### <a name="array"> 配列 </a>
 
+### <a name="func"> 関数 </a>
+関数を定義すると、同じ処理を何回も記述せずに済む。  
+関数は、`func 関数名(引数名: 引数の型)-> 戻り値の型{ 処理 }`のように定義する。  
+引数や戻り値がない場合、適宜省略する。
+~~~Swift
+func hello(){
+    print("hello")
+}
+hello()   //helloと出力
+
+func add(x: Int, y: Int) -> Int{
+    return x + y
+}
+print(add(x: 3, y: 5))    //8と出力
+
+//_で引数を省略できる。
+func add2(_ x: Int, _ y: Int) -> Int{
+    return x + y
+}
+print(add2(3,5))    //8と出力
+
+//分かり易いように引数名の別名を置くこともできる。
+func showTestScore(mathematicsTestScore score: Int) -> String{
+    return "数学の点数は\(score)点"
+}
+showTestScore(mathematicsTestScore: 80)
+~~~
+
 
 
 (多次元配列、ジャグ配列は割愛します)
