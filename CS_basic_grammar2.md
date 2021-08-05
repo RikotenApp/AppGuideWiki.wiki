@@ -120,43 +120,95 @@ Debug.Log(!false);//trueが出力
 練習問題2-2. 「10 < 5」かつ「4 >= 2」の結果を出力しましょう
 
 ### <a name="if"> if文 </a>
-if文を用いると、場合分け処理を行うことができる。 
-~~~Swift
-var value = 5
-if (value < 10){
-    print("value < 10")
+if文を用いると、場合分け処理を行うことができる。「もし～ならば、××」の意味。
+
+if文は以下のような形で書き、もし条件式がtrueでならば、{}内の処理が行われる。
+~~~csharp
+if (条件式){
+    処理
+}
+~~~
+
+以下が具体例
+ 
+~~~csharp
+int value = 5;
+if (value > 0){
+    Debug.Log("valueは正の数");
 }
 ~~~
 出力結果  
-`value < 10`  
-~~~Swift
-var value = 10
-if (value < 10){
-    print("value < 10")
-}else if (value == 10){
-    print("value = 10")
+`valueは正の数`  
+
+
+また、else(「そのほかの」という意味)を用いることで、「もし～ならば、××、そうでなければ〇〇」という意味になる。以下のように書く。
+~~~csharp
+if (条件式){
+    処理1
 }else{
-    print("value > 10")
+   処理2
+}
+~~~
+
+具体例は以下
+~~~csharp
+int value = -5;
+if (value > 0){
+    Debug.Log("valueは正の数");
+}else{
+    Debug.Log("valueは正の数ではありません");
 }
 ~~~
 出力結果  
-`value = 10`  
+`valueは正の数ではありません`
+
+またelse ifによってさらに条件分岐をすることができます。「もし～ならば、××、もし~~~ならば△△、そうでなければ〇〇」という意味になる。以下のように書く。
+~~~csharp
+if (条件式1){
+    処理1
+}else if(条件式2){
+   処理2
+}else{
+   処理3
+}
+~~~
+具体例は以下
+
+~~~csharp
+int value = -5;
+if (value > 0){
+    Debug.Log("valueは正の数");
+}else if(value == 0){
+    Debug.Log("valueは0");
+}else{
+    Debug.Log("valueは負の数");
+}
+~~~
+出力結果  
+`valueは負の数`
+
+なお、複数の条件に合致しても、実行されるのは最初に合致した条件式の処理のみです。また、else ifはいくつでも書くことができます。必要がなければelseは書く必要はありません。
+
+練習問題 2-3. 成績判定システムをつくろう！int型でscoreを定義し、0から100までの任意の整数で初期化する。そして、scoreが90以上なら「あなたの成績はA」、70以上なら「あなたの成績はB」、それ以外ならば「あなたの成績はC」と出力させよう。またscoreの初期化の値をいろいろと変えてみて、正常に動いているか確認しよう。
 
 ### <a name="switch"> switch文　</a>
-switch文を使うと場合分けをさらに簡潔に書くことが可能。  
-~~~Swift
-var value = 101
-switch value {
-case 0:
-    print("0")
-case 1...100:  //1~100
-    print("1~100")
-default:
-    print("others")
+条件分岐の式としてswitch文があります。特に、条件が多い時はif文よりも場合分けをさらに簡潔に書くことが可能です。  
+
+if文との対比でみてみましょう
+~~~csharp
+int rank = 2;
+if(rank == 1){
+    Debug.Log("金メダル"); 
+}else if(rank == 2){
+    Debug.Log("銀メダル");
+}else if(rank == 3){
+    Debug.Log("銅メダル");
+}else{
+    Debug.Log("参加賞");
 }
 ~~~
 出力結果  
-`others`   
+`銀メダル`   
 - 文字列もOK   
 ~~~Swift
 var str = "Apple"
