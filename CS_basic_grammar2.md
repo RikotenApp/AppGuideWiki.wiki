@@ -193,8 +193,27 @@ if (value > 0){
 
 ### <a name="switch"> switch文　</a>
 条件分岐の式としてswitch文があります。特に、条件が多い時はif文よりも場合分けをさらに簡潔に書くことが可能です。  
+以下のように書きます。
 
-if文との対比でみてみましょう
+~~~csharp
+switch(条件の値){
+    case 値1:
+        処理1 
+        break;
+    case 値2:
+        処理2 
+        break;
+    case 値3:
+        処理3 
+        break;
+    default:
+        処理4 
+        break;
+}
+~~~
+条件の値とcaseの後ろにある値が一致した時、その部分にある処理が実行されます。それぞれの処理の最後にbreakを書くことを忘れないようにしましょう。breakを書かないと、そのまま次のcaseの値の比較を続けます(最後までいかないとswitch文を抜け出せなくなる)。また、defaultはどのcaseにも一致しなかった場合に実行されます。必要がなければdefaultは書かなくても問題ありません。
+
+if文との対比で具体例をみてみましょう
 ~~~csharp
 int rank = 2;
 if(rank == 1){
@@ -228,21 +247,8 @@ switch(rank){
 }
 ~~~
 
+練習問題 2-4.  おみくじシステムをつくろう！int型でnumberを定義し、任意の整数で初期化する。switch文を用いて、numberを5で割ったあまりが0の時は「大吉」、1の時は「中吉」、2の時は「吉」、3の時は「凶」、それ以外の時は「大凶」と出力させよう。
 
-- 文字列もOK   
-~~~Swift
-var str = "Apple"
-switch str {
-case "Orange":
-    print("mikan")
-case "Apple":
-    print("ringo")
-default:
-    print("others")
-}
-~~~
-出力結果  
-`ringo` 
 
 ### <a name="for"> for-in文 </a>
 for文を使うと繰り返し処理を簡単に行うことができる。  
