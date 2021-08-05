@@ -2,7 +2,7 @@
 Swiftの基本文法です。自分のパソコンで実際にコードを書きながら覚えていきましょう。
 
 ## 目次
-* [演算子](#)
+* [演算子](#ope)
 * [if文](#if)
 * [switch文](#switch)
 * [for-in文](#for)
@@ -13,6 +13,74 @@ Swiftの基本文法です。自分のパソコンで実際にコードを書き
 
 参考コードは[こちら](https://github.com/aoyagih/SwiftWiki/blob/master/SwiftStudy2.swift)
 ***
+
+### <a name="ope"> 演算子 </a>
+
+復習
+基本文法1の変数の型の部分でbool型を学びました。trueとfalseの2つの値を持つ型です。
+
+~~~csharp
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Sample : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        bool isMac = true;
+        Debug.Log(isMac);//trueが出力
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+~~~
+
+
+ここでは比較演算子と論理演算子について学んでいきます
+
+#### 比較演算子
+
+2つの値を比較するための演算子です。まずは「==」についてです。これは左右の値を比較して、等しい場合はtrue、等しくない場合はfalseを返す演算子です。数学の「=」の意味に近いかもしれません。
+
+~~~csharp
+int x = 10;
+int y = 5;
+int z = 5;
+
+Debug.Log(x == y);//falseが出力
+Debug.Log(z == y);//trueが出力
+~~~
+
+次に「!=」は「==」の否定の意味となり、逆の値が出力されます。
+~~~csharp
+int x = 10;
+int y = 5;
+int z = 5;
+
+Debug.Log(x != y);//trueが出力
+Debug.Log(z != y);//falseが出力
+~~~
+
+続いて大小比較です。以下の例を見てみましょう。
+~~~csharp
+int x = 10;
+int y = 5;
+
+Debug.Log(x < y);//falseが出力
+Debug.Log(x <= y);//falseが出力
+
+Debug.Log(x > y);//trueが出力
+Debug.Log(x >= y);//trueが出力
+~~~
+
+数学の<,>と同じような意味なので直観的に理解しやすいと思います。注意点は、≦や≧がぞれぞれ<=、>=と記述する点です。
+
 
 ### <a name="if"> if文 </a>
 if文を用いると、場合分け処理を行うことができる。 
