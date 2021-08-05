@@ -308,7 +308,7 @@ int y = 2;
 Debug.Log((float)x/y);//2.5が出力
 ~~~
 
-練習問題1-10. bool型の変数isMacを定義し、値としてtrueを代入しよう。次に、Bool型の変数isWindowsを定義し、値としてfalseを代入しよう。     
+練習問題1-10. bool型の変数isMacを定義し、値としてtrueを代入しよう。次に、Bool型の変数isWindowsを定義し、値としてfalseを代入しよう。(windowsユーザーは逆)     
 
 (ここではvar型については割愛します)
 
