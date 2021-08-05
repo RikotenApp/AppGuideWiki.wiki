@@ -367,10 +367,9 @@ Start(){
 ・
 ~~~
 
-出力結果  
-~~~
-sum is 55
-~~~
+練習問題2-5. while文を利用して以下の図のような出力をするプログラムを組もう  
+
+<img width="326" alt="forの練習" src="https://user-images.githubusercontent.com/51013828/128315035-f2c7bab4-4ed3-49fb-8376-1896b8565984.png">
 
 ### <a name="func"> 関数 </a>
 関数を定義すると、同じ処理を何回も記述せずに済む。  
