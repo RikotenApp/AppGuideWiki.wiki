@@ -367,35 +367,67 @@ Start(){
 ・
 ~~~
 
-練習問題2-5. while文を利用して以下の図のような出力をするプログラムを組もう  
+練習問題2-6. while文を利用して以下の図のような出力をするプログラムを組もう  
 
 <img width="326" alt="forの練習" src="https://user-images.githubusercontent.com/51013828/128315035-f2c7bab4-4ed3-49fb-8376-1896b8565984.png">
 
-### <a name="func"> 関数 </a>
-関数を定義すると、同じ処理を何回も記述せずに済む。  
-関数は、`func 関数名(引数名: 引数の型)-> 戻り値の型{ 処理 }`のように定義する。  
-引数や戻り値がない場合、適宜省略する。
-~~~Swift
-func hello(){
-    print("hello")
-}
-hello()   //helloと出力
+##### break,continue
+繰り返し処理では条件がfalseになればその繰り返しが終了します。それ以外にもbreakを使ってそのループを強制終了させることができます。
 
-func add(x: Int, y: Int) -> Int{
-    return x + y
+~~~csharp
+Start(){
+    int i = 1;
+    while(i <= 16){
+        if(i%5 == 0){
+            break;//iの値が5の倍数であればループを抜ける
+        }
+        Debug.Log("羊が" + i + "匹");
+        i++;
+    }
 }
-print(add(x: 3, y: 5))    //8と出力
-
-//_で引数を省略できる。
-func add2(_ x: Int, _ y: Int) -> Int{
-    return x + y
-}
-print(add2(3,5))    //8と出力
-
-//分かり易いように引数名の別名を置くこともできる。
-func showTestScore(mathematicsTestScore score: Int) -> String{
-    return "数学の点数は\(score)点"
-}
-showTestScore(mathematicsTestScore: 80)
 ~~~
+出力結果
+~~~
+羊が1匹
+羊が2匹
+羊が3匹
+羊が4匹
+~~~
+
+ちなみにswitch文でもbreakが出てきましたね。あれも同じ意味です。
+
+continueはbreakと異なり、その周回のループを打ち切りにし、次の周回へ移行する命令です。
+
+~~~csharp
+Start(){
+    int i = 1;
+    while(i <= 16){
+        if(i%5 == 0){
+            i++;
+            continue;//iの値が5の倍数であればこの周回のループを抜けて、次の周回のループへ移行する
+        }
+        Debug.Log("羊が" + i + "匹");
+        i++;
+    }
+}
+~~~
+出力結果
+~~~
+羊が1匹
+羊が2匹
+羊が3匹
+羊が4匹
+羊が6匹
+羊が7匹
+羊が8匹
+羊が9匹
+羊が11匹
+羊が12匹
+羊が13匹
+羊が14匹
+羊が16匹
+~~~
+5の倍数は出力されていませんね
+
+### <a name="array"> 配列 </a>
 
