@@ -499,6 +499,38 @@ for(int i = 0; i < names.Length; i++){   //names.Lengthの値は3
 
 練習問題2-8. string[] names を定義し、要素にグー、チョキ、パーを入れよう。そして、for文を使って「私が出したのはグー」、「私が出したのはチョキ」、「私が出したのはパー」と出力させよう。
 
+
+
+#### new演算子
+初期値が最初から決まっていない場合はnew演算子によって以下のように定義する。
+
+~~~csharp
+int[] fibonacci = new int[10];//フィボナッチ数列を計算するシステム
+
+fibonacci[0] = 1;
+fibonacci[1] = 1;
+
+Debug.Log("0番目は" + fibonacci[0]);
+Debug.Log("1番目は" + fibonacci[1]);
+
+for(int n = 2; n < fibonacci.Length; n++){   
+    fibonacci[n] = fibonacci[n-1] + fibonacci[n-2];
+    Debug.Log(n + "番目は" + fibonacci[n]);
+}
+~~~
+
+出力結果
+<img width="257" alt="fib" src="https://user-images.githubusercontent.com/51013828/128471561-32f7f737-8e84-47aa-bee3-576505163ebb.png">
+
+
+
+~~~csharp
+int[] fibonacci = new int[10];
+~~~
+
+とすると、10個分の要素の配列ができる。(インデックス番号は0から9)
+
+
 (多次元配列、ジャグ配列は割愛します)
 
 
