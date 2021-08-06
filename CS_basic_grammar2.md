@@ -519,7 +519,8 @@ for(int n = 2; n < fibonacci.Length; n++){
 }
 ~~~
 
-出力結果
+出力結果  
+
 <img width="257" alt="fib" src="https://user-images.githubusercontent.com/51013828/128471561-32f7f737-8e84-47aa-bee3-576505163ebb.png">
 
 
