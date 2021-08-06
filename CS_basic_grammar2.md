@@ -501,8 +501,6 @@ for(int i = 0; i < names.Length; i++){   //names.Lengthの値は3
 
 (多次元配列、ジャグ配列は割愛します)
 
-### <a name="func"> 関数 </a>
-関数を定義すると、同じ処理を何回も記述せずに済む。 
 
 
 
