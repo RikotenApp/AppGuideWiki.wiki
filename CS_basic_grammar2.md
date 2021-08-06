@@ -8,7 +8,7 @@ Swiftの基本文法です。自分のパソコンで実際にコードを書き
 * [for文](#for)
 * [while文](#while)
 * [配列](#array)
-* [関数](#func)
+
 
 
 参考コードは[こちら](https://github.com/aoyagih/SwiftWiki/blob/master/SwiftStudy2.swift)
