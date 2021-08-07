@@ -26,7 +26,7 @@ class Calc {
     }
     
     func calcPerPerson(price: Int) {
-        return price / self.tax
+        return price / self.member
     }
 }
 
@@ -84,7 +84,7 @@ class Calc {
     }
     
     func calcPerPerson(price: Int) {
-        return price / self.tax
+        return price / self.member
     }
 }
 
@@ -129,7 +129,7 @@ class Calc {
     }
     
     private func calcPerPerson(price: Int) {
-        return price / self.tax  // もちろん内部では触れられる
+        return price / self.member  // もちろん内部では触れられる
     }
 }
 
@@ -193,7 +193,7 @@ class Calc {
     }
     
     private func calcPerPerson(price: Int) {
-        return price / self.tax  // もちろん内部では触れられる
+        return price / self.member // もちろん内部では触れられる
     }
 }
 
