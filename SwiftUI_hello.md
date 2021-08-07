@@ -1,16 +1,21 @@
 # SwiftUI を使ってみる
 
 1. Xcode を起動し、**Create a new Xcode project** を押そう
-![img](https://i.gyazo.com/66104c554ecec9e5acc1da2d0b2701e1.png)
+<img src="https://i.gyazo.com/66104c554ecec9e5acc1da2d0b2701e1.png" alt="img" width=600px />
 
+
+<br>
+<br>
 <br>
 
 
 2. **App** を選択しよう
 
-![img](https://i.gyazo.com/d470fb576cf54187819a16dbe2699579.png)
+<img src="https://i.gyazo.com/d470fb576cf54187819a16dbe2699579.png" alt="img" width=600px />
 
 
+<br>
+<br>
 <br>
 
 
@@ -23,7 +28,7 @@
 
 そして、**Interface** は `SwiftUI` を選択しよう。
 
-![img](https://i.gyazo.com/b07c29caaa31c975f9124fd6e1e817c2.png)
+<img src="https://i.gyazo.com/b07c29caaa31c975f9124fd6e1e817c2.png" alt="img" width=600px />
 
 
 <br>
@@ -32,19 +37,23 @@ Next を押すと保存先を決める画面が出る。
 
 **create Git repository on my Mac のチェックを外そう。**
 
-![img](https://i.gyazo.com/bcc39c3f1f29262e1770290e8dd059d2.png)
+<img src="https://i.gyazo.com/bcc39c3f1f29262e1770290e8dd059d2.png" alt="img" width=600px />
 
 
+<br>
+<br>
 <br>
 
 
 
 4. 画面の見方
 
-![img](https://i.gyazo.com/50f2e637309056d97ebb03b5cbbc31dc.png)
+<img src="https://i.gyazo.com/50f2e637309056d97ebb03b5cbbc31dc.png" alt="img"/>
 
 
 
+<br>
+<br>
 <br>
 
 
@@ -77,10 +86,11 @@ struct ContentView_Previews: PreviewProvider {
 
 すると以下のようにプレビューが表示され、書き換わったテキストが表示されているでしょう。
 
-<img scr="https://i.gyazo.com/67f3e1d8384917c712e4394f0bb1a16c.png" width="100px">
+<img src="https://i.gyazo.com/67f3e1d8384917c712e4394f0bb1a16c.png" alt="img"/>
 
 
-
+<br>
+<br>
 <br>
 
 
@@ -93,4 +103,4 @@ OS は左上から色々選べるので、好きなものを選択しましょ�
 そして、⌘ + R を押すとエミュレータが起動し、アプリが開きます。しばらく時間がかかるので待ちましょう。
 （アプリが開いてもしばらくの間真っ白だと思いますが、待てば表示されます。）
 
-![img](https://i.gyazo.com/5b91dfcfbb62c766190a838ce613d314.png)
+<img src="https://i.gyazo.com/5b91dfcfbb62c766190a838ce613d314.png" alt="img" width=600px />
