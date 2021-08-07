@@ -17,8 +17,8 @@ class Calc {
     
     // 実際に使う計算メソッド 
     func calc(price: Int) {
-        var priceWithTax = calcTax(price)
-        var pricePerPerson = calcPerPerson(priceWithTax)
+        var priceWithTax = calcTax(price) // 消費税追加
+        var pricePerPerson = calcPerPerson(priceWithTax) // 割り勘計算
         print("一人当たり\(pricePerPerson)円です！")
     }
     
