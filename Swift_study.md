@@ -39,7 +39,12 @@
 
 ### UI を作る
 * [基本的なUIの組み方](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_basic)
-* [データバインディング](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_state_data)
+* [画面遷移しよう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_transition)
+* [State について](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_state)
+* [State を使う UI](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_input)
+* [MVVMを知ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_mvvm)
+* [データ構造を作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_data)
+* [リストを作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_list)
 * [TODO アプリを作る](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_state_todoapp)
 
 ### データ通信
