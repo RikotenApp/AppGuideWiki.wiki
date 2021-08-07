@@ -15,16 +15,19 @@ class Calc {
     var member = 2
     var tax = 0.1
     
+    // 合わせて計算するメソッド 
     func calc(price: Int) {
         var priceWithTax = calcTax(price)
         var pricePerPerson = calcPerPerson(priceWithTax)
         print("一人当たり\(pricePerPerson)円です！")
     }
     
+    // 税率計算用メソッド
     func calcTax(price: Int) {
         return price * (tax + 1)
     }
     
+    // 割り勘メソッド
     func calcPerPerson(price: Int) {
         return price / self.member
     }
