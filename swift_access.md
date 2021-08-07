@@ -15,7 +15,7 @@ class Calc {
     var member = 2
     var tax = 0.1
     
-    // 合わせて計算するメソッド 
+    // 実際に使う計算メソッド 
     func calc(price: Int) {
         var priceWithTax = calcTax(price)
         var pricePerPerson = calcPerPerson(priceWithTax)
