@@ -37,15 +37,18 @@
 * [SwiftUI とは？](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI)
 * [Hello, World!](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_hello)
 
-### UI を作る
+### UI を作ろう
 * [基本的なUIの組み方](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_basic)
+* [リストを作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_app_list)
 * [画面遷移しよう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_transition)
 * [State について](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_state)
 * [State を使う UI](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_input)
-* [MVVMを知ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_mvvm)
-* [データ構造を作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_data)
-* [リストを作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_list)
-* [TODO アプリを作る](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_state_todoapp)
+* [コンポーネントに分けよう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_component)
+
+### アプリを作ろう
+* [MVVMを知ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_app_mvvm)
+* [データ構造を作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_app_data)
+* [TODO アプリを作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_app_todoapp)
 
 ### データ通信
 * [API とは？](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_api_about)
