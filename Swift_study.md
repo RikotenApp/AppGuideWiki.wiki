@@ -38,11 +38,7 @@
 * [Hello, World!](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_hello)
 
 ### UI を作る
-* [データバインディング]
-* [ToDo アプリを作る]
-
-### 状態管理
-* [状態管理とは？](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_state_about)
+* [基本的なUIの組み方](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_ui_basic)
 * [データバインディング](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_state_data)
 * [TODO アプリを作る](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_state_todoapp)
 
