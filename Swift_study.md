@@ -48,8 +48,6 @@
 * [APIからのデータをリスト表示するアプリを作ろう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_api_list)
 * [Firebase とは？](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_firebase_about)
 * [Firebase CRUD](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_firebase_crud)
-* [リアルタイム更新されるデータを扱おう](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_firebase_realtime)
-* [メッセージアプリを作る](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI_firebase_message)
 
 <br>
 
