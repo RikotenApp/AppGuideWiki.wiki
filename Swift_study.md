@@ -31,7 +31,7 @@
 * [列挙型]
 
 ### SwiftUI
-* [SwiftUI 基礎](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI)
+* [SwiftUI とは？](https://github.com/RikotenApp/AppGuideWiki/wiki/SwiftUI)
 * [データバインディング]
 * [ToDo アプリを作る]
 * [メッセージアプリを作る]
