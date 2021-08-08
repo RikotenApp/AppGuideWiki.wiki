@@ -2,7 +2,11 @@
 アプリでよくあるヘッダーをつけてみましょう。  
 iOS では、このヘッダーを **NavigationBar** と呼びます。
 
-headerの画像
+<img src="https://i.gyazo.com/10c9b12c5808329f5d906c8f0b77bbf5.jpg" alt="img" width=300px />
+
+<br>
+<br>
+<br>
 
 ## 実装してみよう
 以下のような、テキストがあるだけのページにヘッダーをつけましょう。
@@ -36,8 +40,14 @@ struct ContentView: View {
 
 これで、以下のようにヘッダーがつきました！簡単ですね。  
 
+<img src="https://i.gyazo.com/4a60d417461bd1428115ca71670f65a1.png" alt="img" width=300px />
 
+<br>
+<br>
+<br>
 
+## カスタマイズしよう
 
 他にも様々な表示設定があるので、以下を参照してください。
 
+[【SwiftUI】NavigationViewの使い方](https://capibara1969.com/2579/)
