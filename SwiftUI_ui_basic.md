@@ -96,6 +96,7 @@ padding をいじったり、Text をさらに増やしたりしてみましょ�
 
 * [【SwiftUI】Textの使い方](https://capibara1969.com/1562/)
 * [【SwiftUI】Buttonの使い方](https://capibara1969.com/1884/)
+* [【SwiftUI】画像（Image）の使い方](https://capibara1969.com/1861/)
 * [【SwiftUI】ForEachの使い方（1/2）](https://capibara1969.com/1634/)
   * 2/2 はまだ見なくていいです。
 * [【SwiftUI】Listの使い方](https://capibara1969.com/2266/)
