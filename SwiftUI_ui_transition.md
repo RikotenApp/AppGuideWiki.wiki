@@ -136,6 +136,8 @@ struct ContentView: View {
 ````
 
 <img src="https://i.gyazo.com/cbb8781020fc0fd25415c20e0c2fe93a.gif" width=272px>
+<br>
+<br>
 
 この時、次のページに押した `fruit` を渡して表示させてみましょう。  
 以下のように、`NextView` にイニシャライザを追加してあげます。  
