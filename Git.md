@@ -1,2 +1,5 @@
 共同開発するためのGitについて、実際にバーチャル理工展アプリを用いて学んでいきましょう。
 
+* [RikotenUnityをCloneしよう](./clone)
+* [RikotenUnityに小さな変更を加えて保存しよう](./change)
+* [RikotenUnityに加えた変更を他の人達へ反映させよう](./push)
