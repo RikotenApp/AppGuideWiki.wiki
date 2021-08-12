@@ -17,6 +17,7 @@ git clone https://github.com/RikotenApp/RikotenUnity.git
 これによってcloneが完了します。もし、何かエラーが発生したらその指示に従ってエラーの解消をしましょう。そして、後世の人たちのために以下にエラーとその解消法をメモしてください。右上のEditボタンでこの文章の編集ができます。終わったら右下にあるSave Pageで保存しましょう。
 
 一応Gitの公式ページのCloneの方法も載せておきます
+
 https://docs.github.com/ja/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository
 
 
