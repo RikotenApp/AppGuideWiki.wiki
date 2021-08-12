@@ -10,7 +10,7 @@ windowsであれば、コマンドプロンプトを開きましょう。そし�
 git clone https://github.com/RikotenApp/RikotenUnity.git
   
   
-(2021.08.12現在。「git clone url名」でcloneができる。将来RikotenUnityの置き場、urlが変わった場合は↑の命令ではcloneできない)
+(「git clone url名」でcloneができる。)
 
 
 これによってcloneが完了します。もし、何かエラーが発生したらその指示に従ってエラーの解消をしましょう。そして、後世の人たちのために以下にエラーとその解消法をメモしてください。右上のEditボタンでこの文章の編集ができます。終わったら右下にあるSave Pageで保存しましょう。
