@@ -1,8 +1,7 @@
 # RikotenUnityをcloneしよう  
 　いよいよバーチャル理工展アプリの開発が始まります。まずは以下のリンクを開きましょう。
 
-https://github.com/RikotenApp/RikotenUnity
-
+https://github.com/RikotenApp/RikotenUnity      
 
 ここにバーチャル理工展アプリのコードなどがまとまっています。これはインターネット上にあり(サーバー)、実際には自分のPCの中にあるわけではありません。まずはこのコードを自分のPC(ローカル)へclone(コピーのイメージ)します。  
   
