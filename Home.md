@@ -39,7 +39,8 @@
 ## Android
 * [アプリのリリース方法](./Android_release)
 ## Unity
-* [Untiy学習用教材](./Unity_study)
+* [学習の流れ](./Unity_study_flow)
+* [C#学習用教材](./Unity_study)
 
 # アプリリリース後
 * [アプリの宣伝方法(執筆中)](./marketing)  
