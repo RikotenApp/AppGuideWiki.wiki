@@ -1,5 +1,5 @@
 # 要件定義をしよう
-　開発手法に関する細かい説明は以下のリンクにある「アプリの開発について/iOS, Android,Unity共通」を参照してください。(https://github.com/RikotenApp/AppGuideWiki/wiki)
+　開発手法に関する細かい説明は以下のリンクにある「アプリの開発について/iOS, Android,Unity共通」を参照してください(https://github.com/RikotenApp/AppGuideWiki/wiki)。  
 実際、基幹理工学部情報理工学科3年の春学期の必修科目に「ソフトウェア工学」という開発手法についての授業があります。これだけで一つの授業になる程、奥深いものです。今回は簡単に設計を行っていきます。
 
 # 
