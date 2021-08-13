@@ -1,6 +1,6 @@
 # snsで宣伝しよう  
 　SNS班の理工展IT開発班のTwitterアカウントを使って宣伝しましょう！(https://twitter.com/rikotenapp_pub)  
-例えば2020年の例では、以下のように進展報告をして宣伝をしていました。(https://twitter.com/RikotenApp_pub/status/1310849303661875201)  
+例えば2020年では、以下のように進展報告をして宣伝をしていました。(https://twitter.com/RikotenApp_pub/status/1310849303661875201)  
 皆さんが作ったシステムも積極的に宣伝していきましょう!
 
 ## 宣伝の流れ
