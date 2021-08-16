@@ -22,13 +22,16 @@ struct ContentView: View {
 なんでや！エラーになるやないか！  
 `let` じゃねえのになんで変えられないんだ！
 
-<img src="https://i.gyazo.com/42b220bebe892bed963c9c8586b12ecc.png" width=400px/>
+<img src="https://i.gyazo.com/42b220bebe892bed963c9c8586b12ecc.png" width=500px/>
 
+<br>
+<br>
+<br>
 
 ## 何のエラーなんや
 エラーメッセージは `self is immutable` と言っていますね。  
 `self` は `self.message` とかで使われる `self` のことです。  
-ここでいう `self` は `ContentView` のことですね。   
+つまり、ここでいう `self` は `ContentView` のことですね。   
 そして、`immutable` は「不変」という意味です。
 
 つまり、このエラーメッセージは言い換えると  
@@ -38,9 +41,12 @@ struct ContentView: View {
 これは、`ContentView` が構造体だからです。
 `struct` は写真のようなものということを思い出してください。  
 写真は一度撮った後、その被写体が移動しようが変わることはありませんね。  
-それと同じで、`struct` のプロパティは変えることができないのです。  
-**もう一度写真を撮る以外はね。 ** 
+それと同じで、`struct` のプロパティは変えることができないのです。
+  
+**もう一度写真を撮る以外はね。**
 
+<br>
+<br>
 
 ## State を使おう
 こんな時は、`@State` を使いましょう。  
