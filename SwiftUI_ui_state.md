@@ -51,6 +51,7 @@ struct ContentView: View {
 ## State を使おう
 こんな時は、`@State` を使いましょう。  
 これをつけたプロパティは、値が更新された時写真を撮り直してくれます！  
+これにより、新しいプロパティが画面に反映されます！
 
 ```swift
 struct ContentView: View {
