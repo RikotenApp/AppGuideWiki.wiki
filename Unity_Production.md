@@ -5,3 +5,4 @@ C#,Unity,Gitの基本操作を学んだら、実際にシステムを作って�
 * [02:開発しよう](./development)
 * [03:pushしよう](https://github.com/RikotenApp/AppGuideWiki/wiki/push)
 * [04:snsで宣伝しよう](./sns)
+* [05:文書化](./document)
