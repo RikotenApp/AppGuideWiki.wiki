@@ -43,6 +43,9 @@ public let COLLAB_MENJI_STAMP = generation + "collab_menji_stamp"
 public let COLLAB_MENJI_COUPON = generation + "collab_menji_coupon"
 ```
 
+<br>
+<br>
+<br>
 </details>
 
 <details>
@@ -70,6 +73,9 @@ iOS チーフから許可が出たときのみ Xcode をアプデするように
 チーフは最新バージョンが出てたら、様子を見ながら慎重に進めること。  
 秋はよく Xcode の大型アプデが来るのでそのアプデはしなくてはならない。（iOS 新バージョンの対応とかだから）
 
+<br>
+<br>
+<br>
 </details>
 
 
@@ -99,4 +105,7 @@ Google Play Store のアップデートキーを無くしたらしい。
 よほど問題だったのか、本当に口癖のように言っていたので...
 
 
+<br>
+<br>
+<br>
 </details>
