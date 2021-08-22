@@ -47,7 +47,28 @@ public let COLLAB_MENJI_COUPON = generation + "collab_menji_coupon"
 
 <details>
 <summary>66期（ver2）</summary>
-記録なし。
+
+# Xcode のバグでビルドしたアプリにバグが発生
+
+## 環境
+* OS: iOS
+
+## 概要
+[この記事を参照](https://qiita.com/katafuchix/items/92c58eceac17a0977e22)  
+テキストフィールドを表示するとクラッシュするという、とんでもないバグが起きているバージョンの Xcode でビルドした。  
+ゆえにクラッシュが起きた。
+
+## 原因
+Xcode のバージョンを上げたこと。
+
+## 対応
+Xcode のバージョンを下げてビルドした。
+
+## 対策
+iOS チーフから許可が出たときのみ Xcode をアプデするようにする。  
+チーフは最新バージョンが出てたら、様子を見ながら慎重に進めること。  
+秋はよく Xcode の大型アプデが来るのでそのアプデはしなくてはならない。（iOS 新バージョンの対応とかだから）
+
 </details>
 
 
