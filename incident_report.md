@@ -4,9 +4,7 @@
 
 <details>
 <summary>68期（ver4）</summary>
-aaaa
-
-awdawd
+まだ起きてない
 </details>
 
 <details>
