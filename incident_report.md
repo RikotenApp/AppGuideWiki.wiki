@@ -14,7 +14,6 @@
 
 ## 環境
 * OS: iOS
-* Xcode: v11.2
 
 ## 概要
 お気に入り保存用の UserDefaults のキーが被ったせいで、去年のデータが表示されてしまうバグが起きた。
@@ -53,6 +52,7 @@ public let COLLAB_MENJI_COUPON = generation + "collab_menji_coupon"
 
 ## 環境
 * OS: iOS
+* Xcode: v11.2
 
 ## 概要
 [この記事を参照](https://qiita.com/katafuchix/items/92c58eceac17a0977e22)  
