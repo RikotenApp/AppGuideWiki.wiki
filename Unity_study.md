@@ -15,7 +15,8 @@ http://judge.u-aizu.ac.jp/onlinejudge/finder.jsp?course=ITP1
 こういう問題を解くのはプログラミングの学習にもってこいなので、早稲田情報理工・通信2年のプログラミングの授業でもこのサイトを使っています。
 ITP1をやりましょう。
 
-・Paizaのスキルチェック問題
+・Paizaのスキルチェック問題  
+https://paiza.jp/challenges  
 　Bランク位の問題までは解けるようになっているといい
 
 
