@@ -3,26 +3,29 @@
 一度は目を通しておいた方がいい。
 
 <details>
-<summary>68期（ver3）</summary>
+<summary>68期（ver4）</summary>
 aaaa
 
 awdawd
 </details>
 
 <details>
-<summary>67期（ver2）</summary>
+<summary>67期（ver3）</summary>
 
 ## UserDefaults のキーが被った
 ### 環境
 * OS: iOS
 
-### 何が起きたか
+### 概要
 お気に入り保存用の UserDefaults のキーが被ったせいで、去年のデータが表示されてしまうバグが起きた。
 
-### なぜ起きたか
+### 原因
 UserDefaults の管理方法が甘い。  
 
-### どうしたか
+### 対応
+諦観。
+
+### 対策
 理工展の代替わりシステム的に引継ぎは必須だが、アプリ班は引継ぎが多すぎて対応できない。  
 なので、ルートディレクトリ配下に `UserDefaults.swift` といったそれを管理するファイルを作成する。  
 そして、ここに定数として置いておき、代が変った時は `generation` を変えればよいとする。  
@@ -44,6 +47,33 @@ public let COLLAB_MENJI_COUPON = generation + "collab_menji_coupon"
 </details>
 
 <details>
-<summary>66期（ver1）</summary>
-aaaa
+<summary>66期（ver2）</summary>
+記録なし。
+</details>
+
+
+<details>
+<summary>65期（ver1）</summary>
+## Google Play Store のアップデートキーを無くした？
+### 環境
+* OS: Android
+
+### 概要
+Google Play Store のアップデートキーを無くしたらしい。  
+これが無いとアップデートできない。
+
+### 原因
+不明。
+
+### 対応
+不明。
+
+### 対策
+口癖のように後輩にこのことを言っていた。
+
+### 補遺
+インシデントレポートが無い時代なので先輩の話をもとに書いた。  
+よほど問題だったのか、本当に口癖のように言っていたので...
+
+
 </details>
