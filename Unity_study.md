@@ -8,6 +8,15 @@
 * [基本文法2](https://github.com/Rikoten/AppGuideWiki/wiki/CS_basic_grammar2)
 * [【基幹理工学部の人へ】C言語とC#の違う点まとめ](https://github.com/Rikoten/AppGuideWiki/wiki/CS_C_difference)
 
+### 演習用おすすめサイト　　練習問題では足りない人向けです
+・AIZU ONLINE JUDGE: Programming Challenge
+http://judge.u-aizu.ac.jp/onlinejudge/finder.jsp?course=ITP1
+会津大学が運営しているプログラミングコンテストのサイト(通称AOJ)です。プログラミングコンテストとは、「コンピュータプログラミングの能力や技術を競い合うコンテストで」、AOJは「アルゴリズムなどに関する問題をコンピュータサイエンスや数学に関係する問題を解く早さを競うものです。」(Wikipedia/プログラミングコンテストより引用)
+こういう問題を解くのはプログラミングの学習にもってこいなので、早稲田情報理工・通信2年のプログラミングの授業でもこのサイトを使っています。
+ITP1をやりましょう。
+
+
+
 ### オブジェクト指向
 
 (2021.08.12現在、オブジェクト指向の教材はまだできていません。)
