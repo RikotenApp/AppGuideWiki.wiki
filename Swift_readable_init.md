@@ -6,5 +6,3 @@
 
 とりあえず作りたいものを作りたいように作るのが一番です。  
 Happy Coding!!!
-
-[「あれ、プログラミングが楽しくない…」【すべてのエンジニアへ】](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_hajimeni)
