@@ -1,4 +1,5 @@
 # iOS アプリ開発学習用教材
+
 ## Swift
 * [Swiftとは？](https://github.com/Rikoten/AppGuideWiki/wiki/Swift%E3%81%A8%E3%81%AF%EF%BC%9F)
 * [さくっとコードを動かしてみよう](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_playground)
@@ -19,6 +20,7 @@
 * [そういや結局オブジェクト指向って？](https://github.com/RikotenApp/AppGuideWiki/wiki/Swift_object)
 
 ### リーダブルコードを求めて
+* [はじめに](https://github.com/Rikoten/AppGuideWiki/wiki/Swift_readable_init)
 * [リーダブルコードとは何か？](https://github.com/Rikoten/AppGuideWiki/wiki/readable_code)
 * [なぜ定数を使うのか？](https://github.com/RikotenApp/AppGuideWiki/wiki/%E3%81%AA%E3%81%9C%E5%AE%9A%E6%95%B0%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%8B)
 * [命名について](https://github.com/Rikoten/AppGuideWiki/wiki/naming)
