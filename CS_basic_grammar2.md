@@ -94,22 +94,22 @@ Debug.Log(x/2 <= y);//trueが出力
 
 | 演算子 | 意味 |
 |:----:|:----:|
-| & | かつ |
-| \| | または |
+| && | かつ |
+| \|\| | または |
 | ! | 否定 |
 
-AND演算子の&は左右の両方がtrueの場合にtrueを出力します。それ以外はfalseです。
+AND演算子の&&は左右の両方がtrueの場合にtrueを出力します。それ以外はfalseです。
 
 ~~~csharp
 int x = 10;
-Debug.Log(x > 0 & x < 30);//trueが出力
+Debug.Log(x > 0 && x < 30);//trueが出力
 ~~~
 
-OR演算子の|は左右のどちらか少なくとも一つがtrueの場合にtrueを出力します。それ以外はfalseです。
+OR演算子の||は左右のどちらか少なくとも一つがtrueの場合にtrueを出力します。それ以外はfalseです。
 
 ~~~csharp
 int x = 10;
-Debug.Log(x > 0 | x == -10);//trueが出力
+Debug.Log(x > 0 || x == -10);//trueが出力
 ~~~
 
 NOT演算子は後に続く値を否定します。
