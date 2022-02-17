@@ -43,7 +43,7 @@
 * [C#学習用教材](./Unity_study)
 ## Flutter
 * [学習の流れ](./Flutter_study_flow)
-* Dart教材
+* [Dart教材](./learn_dart_toppage)
 * Flutter教材
 
 # アプリリリース後
