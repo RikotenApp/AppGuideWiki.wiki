@@ -42,7 +42,7 @@
 * [学習の流れ](./Unity_study_flow)
 * [C#学習用教材](./Unity_study)
 ## Flutter
-* 学習の流れ
+* [学習の流れ](./Flutter_study_flow)
 * Dart教材
 * Flutter教材
 
