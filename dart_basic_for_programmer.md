@@ -189,3 +189,85 @@ void main() {
   print(aaaaa.toString()); // [1, 2, 3, 100] と出力される。
 }
 ```
+
+
+## `if`文、 `switch`文（条件分岐）
+
+他の言語同様、dartにもif, switchを用いた条件分岐があります。これに関しても使い方はほとんどJavaなどの通常の言語と同じです。
+
+### `if`文
+
+```dart
+void main() {
+  // ()の中に条件を書く。trueだった場合、if節が、falseだった場合にはelse節が実行される。
+  if (true) {
+    print('condition was true');   // 実行される
+  } else {
+    print('condition was false');  // 実行されない
+  }
+  
+  // 条件はbool型だったら何でもいい。else節は省略できる。
+  final exampleNumber = 1;
+  if (exampleNumber == 1) {
+    print('exampleNumber equals 1');
+  }
+
+  // else-ifを使うと複数の条件を書くことができる。以下の例ではaaaaaaaaaが出力される。
+  // else-ifでもelse節は省略できる。
+  final otherNumber = 42;
+  if (otherNumber < 10) {
+    print('hoge');
+  } else if (otherNumber == 42) {
+    print('aaaaaaaaa');
+  } else {
+    print('fuga');
+  }
+}
+```
+
+### switch文
+
+これもほぼJavaやCと同じです。`switch (hoge) { ... }`の、hogeでパターンマッチしていくイメージです。
+注意点として、breakを各分岐の最後に実行しない場合、その次のケースにも進んでしまいます。
+また、どのケースにも引っかからなかった場合、default節が実行されます。これは省略可能ですが、バグをなくすためにも入れたほうが安心できます。
+
+```dart
+void main() {
+  // variableの値が'red'なので、一番最初のcaseが実行される。
+  final variable = 'red';
+  switch(variable) {
+    case 'red':
+      print('hoge');
+      break;
+    case 'blue':
+      print('fuga');
+      break;
+    case 'green':
+      print('piyo');
+      break;
+    default:
+      print('aaaaaaaaaaa');
+  }
+}
+```
+
+
+## `for`, `while`文
+
+これについてもJavaやCとほとんど同じです。
+`break`を使うとループ自体を終わり、`continue`を使うとその繰り返し処理を強制終了して次の繰り返しに進みます。
+また、for文に関しては配列と合わせ、
+
+```dart
+void main() {
+  // 0, 2, 3,,, という感じで9まで出力される。
+  for (int 1 = 0; i < 10; i++) {
+    print(i.toString()); // print関数はString型しか出力できない。toString()を使うとint型を文字列型に変換できる。
+  }
+
+  // while(条件式)の、条件式部分がtrueの間ずっとループする。以下は無限ループになり、hogeを出力し続ける。
+  while(true) {
+    print('hoge');
+  }
+}
+```
