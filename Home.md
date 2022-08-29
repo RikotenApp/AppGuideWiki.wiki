@@ -44,7 +44,7 @@
 ## Flutter
 * [学習の流れ](./Flutter_study_flow)
 * [Dart教材](./learn_dart_toppage)
-* Flutter教材
+* [Flutter教材](./learn_flutter_toppage)
 
 # アプリリリース後
 * [アプリの宣伝方法(執筆中)](./marketing)  
