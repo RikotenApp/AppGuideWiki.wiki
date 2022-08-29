@@ -188,7 +188,14 @@ hogehogehoge
 
 ウィジェットは、flutterが提供している物を使う他に、自分で作ることも可能です。
 よく使用する、再利用がしやすそうなパーツは自作ウィジェットとして保存してしまうと色々と楽になります。
+眠気がひどくなってきたのでページを貼り付けておきます。
+
+[https://blog.flutteruniv.com/flutter-widget-original/]()
 
 ## さらに学習を進める
 
-ここまでの話が理解できた人は、恐らくここに載せるページの内容がある程度分かると思います。
+ここまでの話が理解できた人は、恐らくここに載せるページの内容がある程度分かると思います。全部読む必要はありません。チラ見して気になったやつだけ読んでみましょう。
+
+[https://qiita.com/ILTsubugai/items/b0a1ee1b9fbc00fe187a]()
+[https://qiita.com/shinbey221/items/a2af574622b8478b9cad]()
+[https://docs.flutter.dev/development/ui/layout]()
