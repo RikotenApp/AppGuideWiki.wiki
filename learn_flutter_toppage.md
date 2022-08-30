@@ -1,3 +1,7 @@
+# 下に色々書いたけど、この本をChapter 2まで読む方が良いかもしれない。
+
+[https://zenn.dev/kazutxt/books/flutter_practice_introduction]()
+
 # flutterを学ぼう
 
 以下の流れて学んでいきましょう。
@@ -7,10 +11,10 @@
 
 1. 前準備編　インストールして最初のアプリを作る
 2. [画面の作り方](./learn_flutter_layout)
-3. StatefulWidgetを使った状態管理
-4. useStateを使った状態管理
-5. providerとかを使った状態管理
-6. todoアプリを作ってみる
+3. StatefulWidgetを使った状態管理 (まだ書いてない)
+4. useStateを使った状態管理 (まだ書いてない)
+5. providerとかを使った状態管理 (まだ書いてない)
+6. todoアプリを作ってみる (まだ書いてない)
 
 ## インストールする
 
