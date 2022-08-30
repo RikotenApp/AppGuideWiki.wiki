@@ -3,6 +3,8 @@
 以下の流れて学んでいきましょう。
 インストールの流れだけこのページに記載しておきます。
 
+※dartの教材は [ここ](./learn_dart_toppage)
+
 1. 前準備編　インストールして最初のアプリを作る
 2. [画面の作り方](./learn_flutter_layout)
 3. StatefulWidgetを使った状態管理
