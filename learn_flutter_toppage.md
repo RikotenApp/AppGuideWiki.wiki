@@ -1,6 +1,6 @@
 # 下に色々書いたけど、この本をChapter 2まで読む方が良いかもしれない。
 
-[https://zenn.dev/kazutxt/books/flutter_practice_introduction]()
+[https://zenn.dev/kazutxt/books/flutter_practice_introduction](https://zenn.dev/kazutxt/books/flutter_practice_introduction)
 
 # flutterを学ぼう
 
