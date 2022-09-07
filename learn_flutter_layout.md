@@ -316,7 +316,7 @@ void main() {
 よく使用する、再利用がしやすそうなパーツは自作ウィジェットとして保存してしまうと色々と楽になります。
 以下は参考になりそうなページです。暇だったら目を通しておくといいでしょう。
 
-[https://blog.flutteruniv.com/flutter-widget-original/]()
+[https://blog.flutteruniv.com/flutter-widget-original/](https://blog.flutteruniv.com/flutter-widget-original/)
 
 ウィジェットの自作を行うための方法はいくつかありますが、ここでは一番簡単なStatelessWidgetというものを使用します。
 
@@ -575,8 +575,8 @@ class MyWidget extends StatelessWidget {
 
 ここまでの話が理解できた人は、恐らくここに載せるページの内容がある程度分かると思います。全部読む必要はありません。チラ見して気になったやつだけ読んでみましょう。
 
-[https://qiita.com/ILTsubugai/items/b0a1ee1b9fbc00fe187a]()
+[https://qiita.com/ILTsubugai/items/b0a1ee1b9fbc00fe187a](https://qiita.com/ILTsubugai/items/b0a1ee1b9fbc00fe187a)
 
-[https://qiita.com/shinbey221/items/a2af574622b8478b9cad]()
+[https://qiita.com/shinbey221/items/a2af574622b8478b9cad](https://qiita.com/shinbey221/items/a2af574622b8478b9cad)
 
-[https://docs.flutter.dev/development/ui/layout]()
+[https://docs.flutter.dev/development/ui/layout](https://docs.flutter.dev/development/ui/layout)
