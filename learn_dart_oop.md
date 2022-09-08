@@ -33,19 +33,16 @@ List<String> name = ['Yuta Uchijo', 'Kosuke Nakagawa'];
 
 ```dart
 class Human {
-	double sincho;
-	String sex;
-	String name;
-	
-	Human(this.sincho, this.sex, this.name);
+  double sincho;
+  String sex;
+  String name;
+
+  Human(this.name, this.sex, this.sincho);
 }
 
 void main(){
-
-	Human hito1 = Human(170.0, 'M', 'Uchijo Yuta');
-
-	Human hito2 = Human(182.0, 'F', 'Kosuke Nakagawa');
-
+  Human hito1 = Human('Yuta Uchijo', 'M', 180);
+  Human hito2 = Human('Kosuke Nakagawa', 'M', 175);
 }
 ```
 
@@ -79,66 +76,17 @@ Human(....)
 のように作れます。ここで、`....`に何を入れればいいのか？**実は、ここもHumanクラスを作った人がどうにでもカスタムできますし、それを定めたのがコンストラクタです**。
 
 ```dart
-Human(Double _sincho, String _name){
-	this.sincho = _sincho;
-	this.name = _name;
-	sex = 'F';
-}
-```
-
-これの意味を説明します。`function`宣言と似てますが、名前のないこと、**returnはしない(再帰できない)こと以外は`function`と全く同じです**。
-
-この中で、`this`というのが使われていますが、これは**Humanクラスの変数のsincho**と明示しています(別に`double sincho = 180.0;`と外で定義されてるかもしれないので、はっきりと区別をつけるため)。
-
-コンストラクタの中は、**Humanクラスで定義された`sincho, name, sex`に値を入れる**コードを書きますが、他にいろんな操作もできます(つまり、中でデータを加工して成果物を代入だってできます)
-
-上のコンストラクタを定義したら、
-
-```dart
-Human(170.0, 'Uchijo Yuta');
-```
-
-このように、Human型のデータを作れるようになります。(それを`Human hito3 = Human(173.0, 'Uchijo Yuta');`で代入に使ったりできます)
-
-## Sugar Syntax
-
-コンストラクタで一番よく見るのは、
-
-```dart
 class Human {
-	double sincho;
-	String sex;
-	String name;
-	
-	Human(Double _sincho, String __sex, String _name){
-		this.sincho = _sincho;
-		this.sex = __sex;
-		this.name = _name;
-	}
+  ...
+  
+  // ↓がコンストラクタ
+  Human(this.name, this.sex, this.sincho);
 }
 ```
 
-こんな風に順番に、クラスの変数の値を入れるもの。カスタムできるというが、**毎回こんな決まり切ったコードを書くのは冗長である**。
+書き方としては、クラス内の変数名の前に `this.`を付けて、 `Human(...)` に入れるだけです。
 
-こんな時、
-
-```dart
-Human(Double _sincho, String __sex, String _name){
-	this.sincho = _sincho;
-	this.sex = __sex;
-	this.name = _name;
-}
-```
-
-この代わりに
-
-```dart
-Human(this.sincho, this.sex, this.name);//順番は変えてもOK
-```
-
-と書けば、簡単にコンストラクタを定義できる(こっちの方をむしろ使うかも)。
-
-(ちなみに、こんな風にコンストラクタ設定したら、`Human hito4 = Human(175.0, 'M', 'Takeru Ohta');`のようにHuman型のデータの定義と代入ができる)
+こうすることで、 `Human hito1 = Human('Yuta Uchijo', 'M', 180);` といったコードを実行するとHumanクラスを実際に使用することができるようになり、その中には `Human(...)` で指定した値が代入されるようになります。
 
 
 ## データの取り出し方
