@@ -38,12 +38,6 @@ class Human {
 	String name;
 	
 	Human(this.sincho, this.sex, this.name);
-
-	Human(Double _sincho, String _name){
-		this.sincho = _sincho;
-		this.name = _name;
-		sex = 'F';
-	}
 }
 
 void main(){
