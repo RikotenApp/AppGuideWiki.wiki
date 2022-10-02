@@ -47,7 +47,7 @@
 * [Flutter教材](./learn_flutter_toppage)
 
 # gitチュートリアル
-* [gitチュートリアル](./git tutorial)
+* [gitチュートリアル](./git_tutorial)
 
 # アプリリリース後
 * [アプリの宣伝方法(執筆中)](./marketing)  
