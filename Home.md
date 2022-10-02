@@ -46,5 +46,7 @@
 * [Dart教材](./learn_dart_toppage)
 * [Flutter教材](./learn_flutter_toppage)
 
+# gitチュートリアル
+
 # アプリリリース後
 * [アプリの宣伝方法(執筆中)](./marketing)  
